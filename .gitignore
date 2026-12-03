@@ -1,0 +1,30 @@
+# .gitignore — Enterprise One / HRMS (Contabo)
+# NEVER commit secrets or live runtime state. If a file below is ever
+# needed in history, it must be added deliberately with `git add -f`
+# after a human confirms it contains no credential.
+
+# === Secrets / credentials — NEVER commit ===
+.krb5cc
+.sentry-dsn
+ad-bind-password
+vpn.env
+.env
+*.pem
+*.key
+
+# === Live runtime state (regenerated / live data, never versioned) ===
+*.db
+*.db-shm
+*.db-wal
+data/avatars/
+__pycache__/
+*.pyc
+.well-known/
+
+# === Local noise ===
+*.log
+# Local backup tarballs / DB copies (contain live data — never versioned)
+backups/
+# Monitor-rewritten runtime health state (churns every few minutes)
+monitoring/state.json
+.pg-credentials

@@ -1,0 +1,16 @@
+.app-card{transition:transform .16s,border-color .16s}.app-card:hover{transform:translateY(-2px);border-color:var(--primary)}.tabs .tab{cursor:pointer}.table-wrap table td:first-child{font-weight:500}.card .filters{margin-top:4px}.page-head .eyebrow{opacity:.9}.device-screen{position:relative;overflow:hidden}.device-screen:before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 70% 15%,#466b9a55,transparent 45%);pointer-events:none}.notice{border-left:3px solid var(--primary)}@media(max-width:760px){.page-head .head-actions{display:flex;flex-wrap:wrap}.card-head{gap:8px}.card-head h3{line-height:1.4}}
+/* Profile-chip account menu (fix 2026-11-17): the chip opens the profile page; Sign out lives in this menu. */
+.top-user{cursor:pointer}
+.top-user .chevron{cursor:pointer;padding:2px 6px;border-radius:6px}
+.top-user .chevron:hover{background:var(--surface-2)}
+.user-mini{cursor:pointer}
+.eo-user-menu{position:fixed;z-index:70;min-width:190px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);padding:6px}
+.eo-user-menu button{display:flex;width:100%;align-items:center;border:0;background:transparent;color:var(--text);padding:9px 10px;border-radius:7px;font-size:12px;font-weight:600;text-align:left;cursor:pointer}
+.eo-user-menu button:hover{background:var(--surface-2)}
+.eo-user-menu button.danger{color:var(--red)}
+
+/* My Apps restructure (2026-11-20): smaller app tiles + group tiles (one small tile per group; click to drill in). */
+.card.app-card{padding:12px 13px}
+.card.app-card .kpi-icon{width:30px;height:30px;font-size:15px}
+.group-tiles{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.group-tiles-item{cursor:pointer}

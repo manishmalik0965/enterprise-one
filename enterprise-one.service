@@ -1,0 +1,16 @@
+[Unit]
+Description=Enterprise One portal (foundation build)
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/srv/clients/enterprise-one
+ExecStart=/usr/bin/python3 /srv/clients/enterprise-one/app.py --host 127.0.0.1 --port 8095
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

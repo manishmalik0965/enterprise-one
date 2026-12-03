@@ -1,0 +1,22 @@
+{
+  "e1_healthz": {
+    "last_alert_ts": 0,
+    "ok": true,
+    "since": "2026-11-24T11:10:01+00:00"
+  },
+  "e1_login": {
+    "last_alert_ts": 0,
+    "ok": true,
+    "since": "2026-11-24T11:10:01+00:00"
+  },
+  "hrms_root": {
+    "last_alert_ts": 0,
+    "ok": true,
+    "since": "2026-11-24T11:10:01+00:00"
+  },
+  "sstp_ppp0": {
+    "last_alert_ts": 0,
+    "ok": true,
+    "since": "2026-11-24T11:10:01+00:00"
+  }
+}

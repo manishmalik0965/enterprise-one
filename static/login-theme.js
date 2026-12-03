@@ -1,0 +1,1 @@
+try{document.documentElement.dataset.theme=localStorage.getItem("eo-theme")==="dark"?"dark":"light";document.body.dataset.theme=document.documentElement.dataset.theme;}catch(e){}

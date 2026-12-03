@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finance — Settings — Enterprise One</title>
+<link rel="stylesheet" href="/finance/finance.css">
+</head>
+<body data-fin-slug="settings">
+<header class="fin-topbar">
+<a class="fin-brand" href="/">Enterprise One</a><span class="muted">/</span><span class="fin-app">Finance</span>
+<span class="fin-role-badge" id="fin-role-badge"></span>
+<span class="fin-user" id="fin-user"></span>
+<a class="fin-back" href="/">&larr; Back to Enterprise One</a>
+</header>
+<nav class="fin-nav" id="fin-nav" aria-label="Finance sections">
+    <a data-nav="dashboard" href="/finance/dashboard">Dashboard</a>
+    <a data-nav="invoices" href="/finance/invoices">Invoices</a>
+    <a data-nav="expenses" href="/finance/expenses">Expenses</a>
+    <a data-nav="payments" href="/finance/payments">Payments</a>
+    <a data-nav="accounts" href="/finance/accounts">Accounts</a>
+    <a data-nav="customers" href="/finance/customers">Customers</a>
+    <a data-nav="vendors" href="/finance/vendors">Vendors</a>
+    <a data-nav="reports" href="/finance/reports">Reports</a>
+    <a data-nav="settings" href="/finance/settings" data-admin-only>Settings</a>
+    <a data-nav="access" href="/finance/access" data-admin-only>Access</a>
+</nav>
+<main class="fin-main" id="fin-main">
+<div class="fin-page-head">
+<div>
+<h1>Settings</h1>
+<p>Company details and invoice numbering. Finance admin only.</p>
+<p class="small muted" id="fin-readonly-note" hidden>Your Finance role is read-only — you can view everything but cannot change anything.</p>
+</div>
+</div>
+<div id="fin-content"><p class="fin-loading">Loading&hellip;</p></div>
+</main>
+<div class="fin-toast" id="fin-toast" role="status" aria-live="polite"></div>
+</body>
+</html>
