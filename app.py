@@ -4910,7 +4910,11 @@ class H(BaseHTTPRequestHandler):
             krow = q("SELECT id, name, created_by, created_at, last_used_at, active FROM network_keys WHERE id=?", (krow["id"],), one=True)
             return self.send_json(200, {"ok": True, "key": row_dict(krow)})
         if path == "/api/v1/auth/logout" and m == "POST":
-            q("UPDATE sessions SET revoked=1 WHERE id=?", (sess["id"],))
+            # E1-GATE (2026-12-03): logout revokes ALL sessions for this
+            # user, not just the current one — so a sign-out anywhere
+            # ends the sign-in everywhere, and the network gate sees the
+            # user as signed out.
+            q("UPDATE sessions SET revoked=1 WHERE user_id=?", (user["id"],))
             audit("user", user["id"], "logout", "session", sess["id"], "ok", "", self.corr, "")
             self.send_response(200)
             self.send_header("Set-Cookie", "e1_session=; Path=/; HttpOnly; SameSite=Lax" + self._cookie_secure_flag() + "; Max-Age=0")
@@ -8251,7 +8255,11 @@ class H(BaseHTTPRequestHandler):
         _id_token = ""
         if _sess:
             _id_token = _oidc_token_pop(_sess["id"])
-            q("UPDATE sessions SET revoked=1 WHERE id=?", (_sess["id"],))
+            # E1-GATE (2026-12-03): logout revokes ALL sessions for this
+            # user, not just the current one — so a sign-out anywhere
+            # ends the sign-in everywhere, and the network gate sees the
+            # user as signed out.
+            q("UPDATE sessions SET revoked=1 WHERE user_id=?", (_user["id"],))
             if _user:
                 audit("user", _user["id"], "logout", "session", _sess["id"], "ok", "", self.corr, "auth=oidc")
         _target = OIDC_POST_LOGOUT_REDIRECT_URI
