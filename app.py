@@ -3847,7 +3847,7 @@ def public_user(r):
     if not r:
         return None
     # Task B (2026-11-17): the hidden superadmin is never exposed by email.
-    if _is_hidden_email(r.get("email")):
+    if _is_hidden_email(r["email"]):
         return {"id": r["id"], "email": "", "display_name": HIDDEN_ADMIN_DISPLAY, "role": r["role"],
                 "department": r["department"], "directory_id": r["directory_id"], "mfa_enabled": bool(r["mfa_enabled"])}
     return {"id": r["id"], "email": r["email"], "display_name": r["display_name"], "role": r["role"],
@@ -4641,7 +4641,10 @@ class H(BaseHTTPRequestHandler):
             return self.api_oidc_login(query)
         if path == "/api/v1/auth/oidc/callback" and self.command == "GET":
             return self.api_oidc_callback(query)
-        if path == "/api/v1/auth/oidc/logout" and self.command == "POST":
+        if path == "/api/v1/auth/oidc/logout":
+            # Reject other methods before need_auth() can expire an idle session.
+            if self.command != "POST":
+                return self.send_json(404, {"error": "unknown api route"})
             return self.api_oidc_logout()
         if path == "/api/v1/auth/oidc/config" and self.command == "GET":
             return self.api_oidc_config()
