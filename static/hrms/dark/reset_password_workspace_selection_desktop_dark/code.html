@@ -1,0 +1,387 @@
+<!DOCTYPE html><html class="dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_blank" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link rel="stylesheet" href="/hrms-dark.css"/></head><body class="bg-surface font-body-md text-body-md text-on-surface min-h-screen flex flex-col justify-between"><header class="w-full bg-surface-container-lowest/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50"><div class="h-16 w-full px-margin-desktop flex items-center justify-between"><div class="flex items-center gap-space-md"><div class="w-8 h-8 rounded-lg bg-surface-container-highest flex items-center justify-center"><span class="material-symbols-outlined text-primary text-[18px]">shield</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">OBSIDIAN CORE</span><span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider leading-none mt-space-xs">ENTERPRISE ONE SECURE ENCLAVE</span></div></div><div class="flex items-center gap-space-lg"><div class="hidden md:flex items-center gap-space-xs"><span class="material-symbols-outlined text-tertiary text-[16px]">lock</span><span class="font-data-mono text-data-mono text-on-surface-variant">ZERO-TRUST AUTH</span></div></div></div></header><main class="w-full flex-1 flex flex-col items-center justify-center px-margin-desktop py-space-2xl bg-surface"><div class="flex flex-col w-full max-w-6xl mx-auto my-auto py-space-md">
+<!-- Top Command Context Bar -->
+<div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-space-sm mb-space-lg px-space-xs">
+<div class="flex items-center gap-space-sm">
+<div class="inline-flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container-high text-primary">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-ping"></span>
+<span class="font-label-sm text-label-sm tracking-widest uppercase text-on-surface">ENTERPRISE CREDENTIAL RECOVERY</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline">•</span>
+<span class="font-data-mono text-data-mono text-on-surface-variant">REQ-ID: 0x9F41-C182A</span>
+</div>
+<div class="flex items-center gap-space-md text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-space-xs bg-surface-container-lowest px-space-sm py-space-xs rounded">
+<span class="material-symbols-outlined text-tertiary text-[15px]">verified</span>
+<span class="text-on-surface">CLEARANCE LEVEL 4: CRYPTOGRAPHIC SIGN-OFF</span>
+</div>
+</div>
+</div>
+<!-- Primary Dual-Column Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+<!-- Left Column: Main Form & Tenant Selection (8 cols) -->
+<div class="lg:col-span-12 flex flex-col gap-space-lg">
+<!-- Multi-Tenant Selection Card -->
+<section class="bg-surface-container-low rounded-xl p-space-xl shadow-xl relative overflow-hidden">
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary-container via-tertiary to-transparent opacity-80"></div>
+<div class="flex items-center justify-between pb-space-md mb-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="flex items-center justify-center w-6 h-6 rounded bg-surface-container-highest text-primary font-data-mono text-label-sm">01</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Select Enterprise Workspace</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 AUTHORIZED TENANTS</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+          Multi-tenant identity mesh detected. Select the targeted directory partition to apply the credentials update.
+        </p>
+<!-- Tenant Radio Selector List -->
+<div class="space-y-space-sm" id="tenant-selector-group">
+<!-- Option 1: HQ Selected -->
+<label class="tenant-option flex items-center justify-between p-space-md rounded-lg bg-surface-container cursor-pointer transition-all duration-150 hover:bg-surface-container-high group" data-tenant="hq">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="relative flex items-center justify-center">
+<input checked="" class="w-4 h-4 text-primary bg-surface-container-lowest focus:ring-0 focus:ring-offset-0 cursor-pointer accent-primary" name="tenant" type="radio" value="hq">
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-xs flex-wrap">
+<span class="font-headline-sm text-headline-sm text-on-surface">KNKP Travels Pvt. Ltd.</span>
+<span class="px-space-xs py-0.5 rounded-full bg-surface-container-highest text-primary font-label-sm text-label-sm">Primary</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-data-mono text-data-mono truncate mt-0.5">
+<span class="">Delhi, India</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-xs text-tertiary bg-surface-container-lowest px-space-sm py-1 rounded">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+<span class="font-label-sm text-label-sm">VERIFIED</span>
+</div>
+</label>
+</div>
+</section>
+<!-- Password Creation & Confirmation Card -->
+<section class="bg-surface-container-low rounded-xl p-space-xl shadow-xl flex flex-col gap-space-lg">
+<div class="flex items-center justify-between pb-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="flex items-center justify-center w-6 h-6 rounded bg-surface-container-highest text-primary font-data-mono text-label-sm">02</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Create Corporate Passphrase</h2>
+</div>
+
+</div>
+<form class="flex flex-col gap-space-lg" id="reset-password-form" onsubmit="event.preventDefault(); handlePasswordReset();">
+<!-- Password Input 1 -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-label-md text-on-surface uppercase tracking-wider" for="new-pass">New Password</label>
+<span class="font-data-mono text-label-sm text-on-surface-variant">Min. 10 chars</span>
+</div>
+<div class="relative flex items-center">
+<span class="absolute left-3 material-symbols-outlined text-outline text-[18px]">key</span>
+<input class="w-full bg-surface-container-lowest text-on-surface placeholder-outline font-data-mono text-body-md pl-10 pr-10 py-2.5 rounded-lg focus:outline-none focus:bg-surface-container transition-all" id="new-pass" placeholder="Enter robust enterprise passphrase" type="password" value="">
+<button class="absolute right-3 text-outline hover:text-on-surface transition-colors" id="toggle-new-pass" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+</div>
+<!-- Entropy Strength Meter -->
+<div class="mt-space-xs bg-surface-container-lowest p-space-sm rounded-lg flex flex-col gap-space-xs">
+<div class="flex items-center justify-between font-label-sm text-label-sm">
+<div class="flex items-center gap-space-xs">
+<span class="text-tertiary font-headline-sm">Entropy: Strong 88%</span>
+<span class="text-outline">•</span>
+<span class="text-on-surface">Enterprise Compliant</span>
+</div>
+<span class="font-data-mono text-on-surface-variant">84.2 bits</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden flex">
+<div class="h-full bg-tertiary transition-all duration-300 w-[88%]"></div>
+</div>
+</div>
+</div>
+<!-- Password Policy Criteria Checklist -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-xs bg-surface-container p-space-md rounded-lg">
+<div class="flex items-center gap-space-xs text-tertiary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="font-label-sm text-label-sm">At least 10 characters</span>
+</div>
+<div class="flex items-center gap-space-xs text-tertiary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="font-label-sm text-label-sm">Upper &amp; lowercase letters</span>
+</div>
+<div class="flex items-center gap-space-xs text-tertiary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="font-label-sm text-label-sm">At least 1 number &amp; special char</span>
+</div>
+<div class="flex items-center gap-space-xs text-tertiary">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span class="font-label-sm text-label-sm">Does not match past 3 passwords</span>
+</div>
+</div>
+<!-- Password Input 2: Confirm -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex justify-between items-center">
+<label class="font-label-md text-label-md text-on-surface uppercase tracking-wider" for="confirm-pass">Confirm New Password</label>
+<span class="font-data-mono text-label-sm text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">done_all</span>
+                Hash Matches
+              </span>
+</div>
+<div class="relative flex items-center">
+<span class="absolute left-3 material-symbols-outlined text-outline text-[18px]">verified_user</span>
+<input class="w-full bg-surface-container-lowest text-on-surface placeholder-outline font-data-mono text-body-md pl-10 pr-10 py-2.5 rounded-lg focus:outline-none focus:bg-surface-container transition-all" id="confirm-pass" placeholder="Re-enter password for verification" type="password" value="">
+<span class="absolute right-3 text-tertiary flex items-center">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+</span>
+</div>
+</div>
+<!-- Security Policy Toggle Switch -->
+<div class="flex items-center justify-between p-space-md rounded-lg bg-surface-container">
+<div class="flex flex-col pr-space-md">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold">Global Session Invalidation</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Instantly terminate all active tokens across mobile devices, web sessions, and federated CLI credentials.</span>
+</div>
+<label class="relative inline-flex items-center cursor-pointer shrink-0">
+<input checked="" class="sr-only peer" id="session-invalidation-toggle" type="checkbox">
+<div class="w-11 h-6 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-on-primary-container after:border-surface-variant after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Actions -->
+<div class="flex flex-col sm:flex-row items-center justify-between gap-space-md pt-space-xs">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-space-xs" href="#">
+<span class="material-symbols-outlined text-[16px]">arrow_back</span>
+              Return to Sign In
+            </a>
+<button class="w-full sm:w-auto px-space-xl py-2.5 rounded-lg bg-primary-container text-on-primary font-headline-sm text-headline-sm hover:brightness-110 active:scale-[0.98] transition-all flex items-center justify-center gap-space-sm shadow-lg shadow-primary-container/20" id="submit-btn" type="submit">
+<span class="">Update Credentials &amp; Open Workspace</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</form>
+</section>
+<!-- IT Security Desk Emergency Bypass Footer Link -->
+<div class="flex items-center justify-between px-space-md py-space-sm rounded-lg bg-surface-container-lowest text-on-surface-variant">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-error">support_agent</span>
+<span class="font-body-sm text-body-sm">Locked out or missing cryptographic key?</span>
+</div>
+<a class="font-label-sm text-label-sm text-primary hover:underline flex items-center gap-space-xs" href="#">
+<span class="">IT Desk Bypass</span>
+<span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Right Side Rail Telemetry Column (4 cols) -->
+</div>
+<!-- Micro-Interactions Script -->
+<script>
+    // Visibility toggle for new password input
+    const toggleBtn = document.getElementById('toggle-new-pass');
+    const newPassInput = document.getElementById('new-pass');
+    if (toggleBtn && newPassInput) {
+      toggleBtn.addEventListener('click', function() {
+        const isPassword = newPassInput.getAttribute('type') === 'password';
+        newPassInput.setAttribute('type', isPassword ? 'text' : 'password');
+        const icon = this.querySelector('span');
+        if (icon) {
+          icon.textContent = isPassword ? 'visibility_off' : 'visibility';
+        }
+      });
+    }
+
+    // Tenant selection styles sync
+    const tenantLabels = document.querySelectorAll('.tenant-option');
+    tenantLabels.forEach(label => {
+      label.addEventListener('click', () => {
+        tenantLabels.forEach(l => {
+          l.classList.remove('bg-surface-container');
+          l.classList.add('bg-surface-container-lowest');
+        });
+        label.classList.remove('bg-surface-container-lowest');
+        label.classList.add('bg-surface-container');
+      });
+    });
+
+    // Session lease countdown simulation
+    let secondsLeft = 892;
+    const timerElem = document.getElementById('lease-timer');
+    const progressElem = document.getElementById('lease-progress');
+    
+    if (timerElem && progressElem) {
+      setInterval(() => {
+        if (secondsLeft > 0) {
+          secondsLeft--;
+          const mins = Math.floor(secondsLeft / 60);
+          const secs = secondsLeft % 60;
+          timerElem.textContent = `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+          const pct = Math.max(0, (secondsLeft / 900) * 100);
+          progressElem.style.width = pct + '%';
+        }
+      }, 1000);
+    }
+
+    // Form feedback toast simulation
+    function handlePasswordReset() {
+      const btn = document.getElementById('submit-btn');
+      if (btn) {
+        btn.disabled = true;
+        btn.classList.add('opacity-80');
+        btn.innerHTML = `<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>Committing Partition Sync...</span>`;
+        
+        setTimeout(() => {
+          btn.classList.remove('bg-primary-container', 'text-on-primary');
+          btn.classList.add('bg-tertiary-container', 'text-on-tertiary');
+          btn.innerHTML = `<span class="material-symbols-outlined text-[18px]">task_alt</span><span>Credentials Propagated Successfully</span>`;
+        }, 1200);
+      }
+    }
+  </script>
+<!-- Credential Reset Confirmation Modal -->
+<div id="credentials-success-modal" class="fixed inset-0 z-50 flex items-center justify-center p-space-md bg-surface-container-lowest/80 backdrop-blur-xl transition-all duration-300 opacity-0 pointer-events-none">
+  <div id="credentials-modal-card" class="w-full max-w-xl bg-surface-container-low border border-outline-variant/30 rounded-xl shadow-2xl p-space-xl relative overflow-hidden transition-all duration-300 scale-95">
+    <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-tertiary via-primary to-primary-container"></div>
+    
+    <div class="flex items-start justify-between pb-space-md mb-space-md border-b border-outline-variant/20">
+      <div class="flex items-center gap-space-sm">
+        <div class="w-10 h-10 rounded-lg bg-tertiary-container/30 flex items-center justify-center text-tertiary">
+          <span class="material-symbols-outlined text-[24px]">verified_user</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-headline-sm text-headline-sm text-on-surface">Credentials Synced &amp; Attested</span>
+          <span class="font-label-sm text-label-sm text-on-surface-variant font-data-mono">PARTITION COMMIT: 0x8F04-EA19B</span>
+        </div>
+      </div>
+      <button id="close-success-modal" type="button" class="text-outline hover:text-on-surface p-1 rounded hover:bg-surface-container transition-colors" aria-label="Close modal">
+        <span class="material-symbols-outlined text-[20px]">close</span>
+      </button>
+    </div>
+
+    <div class="space-y-space-md mb-space-lg">
+      <div class="bg-surface-container-lowest p-space-md rounded-lg flex items-center justify-between">
+        <div class="flex flex-col">
+          <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Target Workspace</span>
+          <span class="font-headline-sm text-headline-sm text-on-surface mt-0.5" id="modal-target-workspace-name">KNKP Travels Pvt. Ltd.</span>
+        </div>
+        <div class="flex items-center gap-space-xs text-tertiary bg-surface-container px-space-sm py-1 rounded">
+          <span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>
+          <span class="font-label-sm text-label-sm">ACTIVE SESSION</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+        <div class="bg-surface-container p-space-sm rounded-lg flex flex-col gap-0.5">
+          <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">New Session Token</span>
+          <span class="font-data-mono text-label-sm text-primary font-bold truncate">AUTH_SESS_7C92...3F0A</span>
+        </div>
+        <div class="bg-surface-container p-space-sm rounded-lg flex flex-col gap-0.5">
+          <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Propagated Enclaves</span>
+          <span class="font-data-mono text-label-sm text-tertiary font-bold">3/3 Nodes Synchronized</span>
+        </div>
+      </div>
+
+      <div class="bg-surface-container-lowest p-space-md rounded-lg border border-outline-variant/20 flex items-center justify-between">
+        <div class="flex items-center gap-space-sm text-on-surface">
+          <span class="material-symbols-outlined text-primary text-[20px]">schedule</span>
+          <span class="font-body-sm text-body-sm">Automatic redirect to workspace in <strong id="redirect-countdown" class="text-primary font-data-mono text-[15px]">5</strong>s</span>
+        </div>
+        <div class="w-24 h-1.5 bg-surface-container-highest rounded-full overflow-hidden flex">
+          <div id="countdown-progress" class="h-full bg-primary transition-all duration-1000 w-full"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-center justify-end gap-space-sm">
+      <button id="stay-console-btn" type="button" class="w-full sm:w-auto px-space-md py-2 rounded-lg bg-surface-container text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high font-label-md text-label-md transition-all">
+        Stay on Security Console
+      </button>
+      <button id="launch-workspace-btn" type="button" class="w-full sm:w-auto px-space-lg py-2.5 rounded-lg bg-primary-container text-on-primary font-headline-sm text-headline-sm hover:brightness-110 active:scale-[0.98] transition-all flex items-center justify-center gap-space-xs shadow-lg shadow-primary-container/20">
+        <span class="">Launch Workspace Now</span>
+        <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function() {
+    const modal = document.getElementById('credentials-success-modal');
+    const modalCard = document.getElementById('credentials-modal-card');
+    const closeBtn = document.getElementById('close-success-modal');
+    const stayBtn = document.getElementById('stay-console-btn');
+    const launchBtn = document.getElementById('launch-workspace-btn');
+    const countdownElem = document.getElementById('redirect-countdown');
+    const countdownProgress = document.getElementById('countdown-progress');
+    const workspaceNameElem = document.getElementById('modal-target-workspace-name');
+    let countdownInterval = null;
+
+    function showSuccessModal() {
+      const checkedTenant = document.querySelector('input[name="tenant"]:checked');
+      if (checkedTenant && workspaceNameElem) {
+        const tenantCard = checkedTenant.closest('.tenant-option');
+        const name = tenantCard ? tenantCard.querySelector('.font-headline-sm') : null;
+        if (name) workspaceNameElem.textContent = name.textContent.trim();
+      }
+      if (modal && modalCard) {
+        modal.classList.remove('opacity-0', 'pointer-events-none');
+        modalCard.classList.remove('scale-95');
+        modalCard.classList.add('scale-100');
+        startCountdown();
+      }
+    }
+
+    function hideSuccessModal() {
+      if (countdownInterval) clearInterval(countdownInterval);
+      if (modal && modalCard) {
+        modalCard.classList.remove('scale-100');
+        modalCard.classList.add('scale-95');
+        modal.classList.add('opacity-0', 'pointer-events-none');
+      }
+    }
+
+    function startCountdown() {
+      if (countdownInterval) clearInterval(countdownInterval);
+      let timeLeft = 5;
+      if (countdownElem) countdownElem.textContent = timeLeft;
+      if (countdownProgress) countdownProgress.style.width = '100%';
+      countdownInterval = setInterval(() => {
+        timeLeft--;
+        if (countdownElem) countdownElem.textContent = timeLeft;
+        if (countdownProgress) countdownProgress.style.width = ((timeLeft / 5) * 100) + '%';
+        if (timeLeft <= 0) {
+          clearInterval(countdownInterval);
+          window.location.reload();
+        }
+      }, 1000);
+    }
+
+    if (closeBtn) closeBtn.addEventListener('click', hideSuccessModal);
+    if (stayBtn) stayBtn.addEventListener('click', hideSuccessModal);
+    if (modal) {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) hideSuccessModal();
+      });
+    }
+    if (launchBtn) {
+      launchBtn.addEventListener('click', () => {
+        if (countdownInterval) clearInterval(countdownInterval);
+        launchBtn.innerHTML = `<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>Initializing Workspace...</span>`;
+        setTimeout(() => window.location.reload(), 800);
+      });
+    }
+
+    window.handlePasswordReset = function() {
+      const btn = document.getElementById('submit-btn');
+      if (btn) {
+        btn.disabled = true;
+        btn.classList.add('opacity-80');
+        btn.innerHTML = `<span class="material-symbols-outlined text-[18px] animate-spin">refresh</span><span>Committing Partition Sync...</span>`;
+        setTimeout(() => {
+          btn.classList.remove('bg-primary-container', 'text-on-primary');
+          btn.classList.add('bg-tertiary-container', 'text-on-tertiary');
+          btn.innerHTML = `<span class="material-symbols-outlined text-[18px]">task_alt</span><span>Credentials Propagated</span>`;
+          showSuccessModal();
+        }, 900);
+      }
+    };
+  })();
+</script></div></main><footer class="w-full bg-surface-container-lowest/80 backdrop-blur-xl py-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="w-full px-margin-desktop flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-xs text-on-surface-variant"><span class="material-symbols-outlined text-[14px]">verified_user</span><span class="font-label-sm text-label-sm">256-BIT AES HARDWARE ENCRYPTION</span></div></div><div class="flex items-center gap-space-lg text-on-surface-variant"><a class="font-label-sm text-label-sm hover:text-on-surface transition-colors" href="#">ENCLAVE SECURITY DIRECTIVE</a><a class="font-label-sm text-label-sm hover:text-on-surface transition-colors" href="#">COMPLIANCE AUDIT DISCLOSURE</a><a class="font-label-sm text-label-sm hover:text-on-surface transition-colors" href="#">HARDWARE KEY SUPPORT</a></div></div></footer>
+
+</body></html>

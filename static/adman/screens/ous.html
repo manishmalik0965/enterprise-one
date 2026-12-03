@@ -1,0 +1,122 @@
+<!doctype html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AD Manager &mdash; Organizational Units &mdash; Enterprise One</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+<link id="adm-theme-css" rel="stylesheet" href="/hrms-light.css">
+<!-- The theme <link> MUST precede the boot script below: the
+     boot swaps this link's href to /hrms-dark.css, and a script
+     cannot find an element that has not been parsed yet. -->
+<script>
+/* AD Manager theme boot (before paint): follows the Enterprise One saved
+ * preference (localStorage "eo-theme", the same key HRMS uses) or an
+ * explicit ?theme= in the URL. Default is LIGHT. */
+(function () {
+  try {
+    var q = new URLSearchParams(window.location.search).get('theme');
+    var t = q || window.localStorage.getItem('eo-theme') || 'light';
+    if (t !== 'light' && t !== 'dark') t = 'light';
+    document.documentElement.className = t;
+    var l = document.getElementById('adm-theme-css');
+    if (l) l.href = t === 'dark' ? '/hrms-dark.css' : '/hrms-light.css';
+  } catch (e) {}
+})();
+</script>
+<link rel="stylesheet" href="/adman/adman.css">
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased">
+<div class="fixed inset-0 z-40 bg-inverse-surface/40 backdrop-blur-sm hidden md:hidden" id="adm-mobile-backdrop"></div>
+<aside class="fixed left-0 top-0 bottom-0 h-screen w-72 bg-surface-container-lowest z-50 flex flex-col justify-between transition-transform duration-300 ease-in-out -translate-x-full md:translate-x-0 shadow-[0_1px_8px_rgba(0,0,0,0.04)]" id="adm-sidebar">
+<div class="flex flex-col h-full">
+<div class="h-16 px-space-lg flex items-center justify-between bg-surface-container-lowest">
+<div class="flex items-center gap-space-sm">
+<img alt="AD Manager logo" class="h-8 w-auto object-contain" src="/logos/adman.svg">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface leading-none">Enterprise One</span>
+<span class="font-label-sm text-[10px] text-primary tracking-wide uppercase mt-space-xs">AD Manager</span>
+</div>
+</div>
+<button class="md:hidden text-on-surface-variant hover:text-on-surface p-space-xs" id="adm-sidebar-close" type="button" title="Close menu"><span class="material-symbols-outlined text-[20px]">close</span></button>
+</div>
+<div class="flex-1 overflow-y-auto px-space-md py-space-sm space-y-space-md">
+<div class="space-y-space-xs">
+<div class="px-space-sm font-label-sm text-label-sm tracking-wider uppercase text-on-surface-variant/70">AD Manager</div>
+<nav class="space-y-space-xs" id="adm-nav">
+<a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-nav="dashboard" href="/adman/dashboard"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Dashboard</span></a>
+<a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-nav="users" href="/adman/users"><span class="material-symbols-outlined text-[20px]">group</span><span>Users</span></a>
+<a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-nav="groups" href="/adman/groups"><span class="material-symbols-outlined text-[20px]">groups</span><span>Groups</span></a>
+<a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors bg-primary-container text-on-primary-container font-semibold shadow-sm" data-nav="ous" href="/adman/ous"><span class="material-symbols-outlined text-[20px]">account_tree</span><span>OUs</span></a>
+<a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-nav="computers" href="/adman/computers"><span class="material-symbols-outlined text-[20px]">computer</span><span>Computers</span></a>
+<a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-nav="gpos" href="/adman/gpos"><span class="material-symbols-outlined text-[20px]">policy</span><span>Group Policy</span></a>
+<a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" data-nav="audit" href="/adman/audit"><span class="material-symbols-outlined text-[20px]">history</span><span>Audit log</span></a>
+</nav>
+</div>
+<div class="space-y-space-xs">
+<div class="px-space-sm font-label-sm text-label-sm tracking-wider uppercase text-on-surface-variant/70">Enterprise One</div>
+<nav class="space-y-space-xs">
+<a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" href="/"><span class="material-symbols-outlined text-[20px]">home</span><span>Back to Enterprise One</span></a>
+<a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" href="/hrms/dashboard"><span class="material-symbols-outlined text-[20px]">group</span><span>HRMS Dashboard</span></a>
+</nav>
+</div>
+</div>
+<div class="p-space-md bg-surface-container-low m-space-sm rounded-xl">
+<div class="flex items-center justify-between mb-space-xs">
+<div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-primary"></span><span class="font-label-sm text-label-sm text-on-surface font-semibold">AD Manager</span></div>
+<span class="font-label-sm text-[11px] text-on-surface-variant" id="adm-tier-badge">Enterprise One</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-[11px]"><span id="adm-tier-sub">Active Directory &middot; KNKP Travels</span><span id="adm-tier-src" class="font-semibold text-primary">Live LDAP</span></div>
+</div>
+</div>
+</aside>
+<header class="fixed top-0 left-0 right-0 md:left-72 h-16 bg-surface-container-lowest/95 backdrop-blur z-40 flex items-center gap-space-sm px-space-md md:px-space-lg border-b border-outline-variant/40">
+<button class="md:hidden p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface" id="adm-sidebar-open" type="button" title="Open menu"><span class="material-symbols-outlined text-[22px]">menu</span></button>
+<div class="relative flex-1 max-w-2xl">
+<span class="material-symbols-outlined absolute left-space-md top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span>
+<input class="w-full h-10 pl-10 pr-14 bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/70 font-body-md text-body-md rounded-lg outline-none focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all" id="adm-global-search" placeholder="Search users, groups, computers, GPOs&hellip;" type="text">
+<div class="absolute right-space-sm top-1/2 -translate-y-1/2 flex items-center gap-0.5 bg-surface-container px-space-xs py-0.5 rounded font-label-sm text-[11px] text-on-surface-variant"><span class="text-[10px]">&#8984;</span><span>K</span></div>
+</div>
+<div class="flex items-center gap-space-xs md:gap-space-sm ml-auto">
+<button class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" id="adm-theme-toggle" type="button" title="Toggle theme"><span class="material-symbols-outlined text-[20px] dark:hidden">dark_mode</span><span class="material-symbols-outlined text-[20px] hidden dark:block">light_mode</span></button>
+<div class="relative">
+<button class="hidden sm:flex items-center gap-space-xs px-space-md py-space-sm bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary-container transition-all" id="adm-quick-action" type="button" aria-haspopup="true"><span class="material-symbols-outlined text-[18px]">add</span><span>Quick Action</span><span class="material-symbols-outlined text-[16px]">expand_more</span></button>
+<div class="hidden absolute right-0 top-12 w-56 rounded-xl bg-surface-container-lowest shadow-lg border border-outline-variant/40 p-2 z-50" id="adm-quick-menu" role="menu">
+<a class="flex items-center gap-space-sm px-3 py-2 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container" href="/adman/users"><span class="material-symbols-outlined text-[18px]">person_add</span><span>Add user</span></a>
+<a class="flex items-center gap-space-sm px-3 py-2 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container" href="/adman/computers"><span class="material-symbols-outlined text-[18px]">computer</span><span>Add computer</span></a>
+<a class="flex items-center gap-space-sm px-3 py-2 rounded-lg font-label-md text-label-md text-on-surface hover:bg-surface-container" href="/adman/gpos"><span class="material-symbols-outlined text-[18px]">link</span><span>Link GPO</span></a>
+</div>
+</div>
+<a class="relative p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" href="/adman/audit" title="Audit log"><span class="material-symbols-outlined text-[20px]">notifications</span></a>
+<a class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" href="/adman/dashboard" title="About AD Manager"><span class="material-symbols-outlined text-[20px]">help</span></a>
+<div class="h-6 w-px bg-outline-variant/30 hidden sm:block mx-space-xs"></div>
+<a class="flex items-center gap-space-sm cursor-pointer pl-space-xs" href="/hrms/employee-profile" title="My profile">
+<div class="relative">
+<div class="w-8 h-8 rounded-full ring-2 ring-surface-container-high bg-surface-container-high flex items-center justify-center font-label-md text-label-md text-on-surface font-semibold" id="adm-avatar">&mdash;</div>
+<span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-primary-container ring-2 ring-surface-container-lowest rounded-full"></span>
+</div>
+<div class="hidden lg:flex flex-col text-left">
+<span class="font-label-md text-label-md text-on-surface font-semibold leading-tight" id="adm-user-name">&mdash;</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant leading-none" id="adm-user-role">Platform Admin</span>
+</div>
+<span class="material-symbols-outlined text-outline text-[18px] hidden lg:block">expand_more</span>
+</a>
+</div>
+</header>
+<main class="w-full pt-16 md:pl-72 min-h-screen bg-background">
+<div class="p-space-md md:p-space-xl space-y-space-lg max-w-[1600px] mx-auto w-full">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="space-y-space-xs">
+<div class="flex items-center gap-space-xs font-label-sm text-label-sm text-on-surface-variant"><span>AD Manager</span><span class="material-symbols-outlined text-[14px]">chevron_right</span><span class="text-primary font-semibold">Organizational Units</span></div>
+<h1 class="font-display-hero text-display-hero text-on-surface tracking-tight">Organizational Units</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Create, rename, move objects between, and delete OUs.</p>
+</div>
+<div class="flex items-center gap-space-sm flex-wrap" id="adm-page-actions"></div>
+</div>
+<div id="adm-content"><p class="adm-loading">Loading&hellip;</p></div>
+</div>
+</main>
+<div class="adm-toast" id="adm-toast" role="status" aria-live="polite"></div>
+</body>
+</html>

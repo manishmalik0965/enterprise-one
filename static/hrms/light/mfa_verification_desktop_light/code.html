@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_blank" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main > :first-child { margin-top: 0 !important; } main > :last-child { margin-bottom: 0 !important; } } ::-webkit-scrollbar { display: none; }</style><link rel="stylesheet" href="/hrms-light.css"/></head><body class="min-h-full bg-surface text-on-surface font-body-md text-body-md antialiased"><main class="w-full min-h-screen bg-surface"><div class="flex flex-col w-full">
+<div class="w-full px-space-lg py-space-xl flex items-center justify-center min-h-[calc(100vh-2rem)]">
+<!-- Enterprise Background Ambience Elements -->
+<div class="fixed inset-0 pointer-events-none overflow-hidden flex items-center justify-center opacity-40">
+<div class="absolute -top-32 left-1/4 w-[38rem] h-[38rem] rounded-full bg-surface-variant/40 blur-3xl"></div>
+<div class="absolute bottom-10 right-1/4 w-[32rem] h-[32rem] rounded-full bg-primary-fixed/30 blur-3xl"></div>
+</div>
+<!-- Main Workspace Auth Container -->
+<div class="relative w-full max-w-5xl grid grid-cols-1 lg:grid-cols-12 gap-gutter items-stretch z-10">
+<!-- Left Column / Primary Verification Card -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl shadow-xl p-space-xl flex flex-col justify-between relative overflow-hidden">
+<!-- Top Status Bar: Tenant Context -->
+<div>
+<div class="flex items-center justify-between pb-space-md mb-space-lg bg-surface-container-low px-space-md py-space-sm rounded-lg">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="material-symbols-outlined text-primary text-[1.125rem] flex-shrink-0">domain_verification</span>
+<span class="font-label-sm text-label-sm text-on-surface truncate">
+                Active Tenant: <span class="font-semibold text-primary">KNKP Travels Pvt. Ltd.</span>
+              </span>
+</div>
+<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface-variant font-label-sm text-[0.6875rem]">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> TLS 1.3
+            </span>
+</div>
+<!-- Header & Shield Icon -->
+<div class="flex items-start gap-space-md mb-space-md">
+<div class="relative flex-shrink-0">
+<div class="w-12 h-12 rounded-xl bg-primary-container/10 flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[1.75rem]" style="font-variation-settings: 'FILL' 1;">shield_with_heart</span>
+</div>
+<span class="absolute -bottom-1 -right-1 flex h-4 w-4">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-4 w-4 bg-secondary text-on-secondary items-center justify-center text-[9px] font-bold">✓</span>
+</span>
+</div>
+<div class="flex-1">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Two-Step Security Clearance</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                A 6-digit corporate clearance code was dispatched to your registered authenticator endpoint.
+              </p>
+</div>
+</div>
+<!-- Discrete OTP Input Cells -->
+<div class="mb-space-lg">
+<div class="flex items-center justify-between mb-space-xs">
+<label class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">
+                Clearance Token
+              </label>
+<div class="flex items-center gap-1 text-primary text-body-sm font-medium">
+<span class="material-symbols-outlined text-[1rem]">lock</span>
+<span>Hardware End-to-End Encrypted</span>
+</div>
+</div>
+<!-- OTP Input Matrix -->
+<div class="grid grid-cols-6 gap-2 sm:gap-3 py-space-sm" id="otp-container">
+<!-- Cell 1: Filled -->
+<div class="h-14 sm:h-16 rounded-lg bg-surface-container-low flex flex-col items-center justify-center transition-all">
+<span class="font-data-mono-lg text-data-mono-lg text-on-surface font-bold">8</span>
+<div class="w-4 h-0.5 bg-primary/40 rounded-full mt-1"></div>
+</div>
+<!-- Cell 2: Filled -->
+<div class="h-14 sm:h-16 rounded-lg bg-surface-container-low flex flex-col items-center justify-center transition-all">
+<span class="font-data-mono-lg text-data-mono-lg text-on-surface font-bold">4</span>
+<div class="w-4 h-0.5 bg-primary/40 rounded-full mt-1"></div>
+</div>
+<!-- Cell 3: Filled -->
+<div class="h-14 sm:h-16 rounded-lg bg-surface-container-low flex flex-col items-center justify-center transition-all">
+<span class="font-data-mono-lg text-data-mono-lg text-on-surface font-bold">9</span>
+<div class="w-4 h-0.5 bg-primary/40 rounded-full mt-1"></div>
+</div>
+<!-- Cell 4: Filled -->
+<div class="h-14 sm:h-16 rounded-lg bg-surface-container-low flex flex-col items-center justify-center transition-all">
+<span class="font-data-mono-lg text-data-mono-lg text-on-surface font-bold">1</span>
+<div class="w-4 h-0.5 bg-primary/40 rounded-full mt-1"></div>
+</div>
+<!-- Cell 5: ACTIVE CURSOR FOCUS -->
+<div class="h-14 sm:h-16 rounded-lg bg-surface-container-highest shadow-md flex flex-col items-center justify-center relative scale-105 transition-all">
+<div class="w-0.5 h-7 bg-primary animate-pulse rounded-full"></div>
+<div class="w-6 h-1 bg-primary rounded-full mt-1"></div>
+</div>
+<!-- Cell 6: Pending -->
+<div class="h-14 sm:h-16 rounded-lg bg-surface-container-low/70 flex flex-col items-center justify-center opacity-60">
+<span class="font-data-mono-lg text-data-mono-lg text-outline">•</span>
+<div class="w-3 h-0.5 bg-outline-variant rounded-full mt-1"></div>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2 flex items-center gap-1">
+<span class="material-symbols-outlined text-[0.95rem] text-outline">info</span>
+              Enter the remaining digit or paste entire corporate token string.
+            </p>
+</div>
+<!-- Resend & Countdown Section -->
+<div class="flex items-center justify-between bg-surface-container-low px-space-md py-space-sm rounded-lg mb-space-lg">
+<div class="flex items-center gap-space-sm">
+<div class="relative w-7 h-7 flex items-center justify-center">
+<svg class="w-7 h-7 -rotate-90" viewbox="0 0 36 36">
+<path class="text-surface-variant" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3"></path>
+<path class="text-primary transition-all duration-1000 ease-linear" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-dasharray="75, 100" stroke-linecap="round" stroke-width="3"></path>
+</svg>
+<span class="absolute font-data-mono-md text-[0.6875rem] font-bold text-on-surface" id="timer-val">45s</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Token expires soon</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="font-label-sm text-label-sm text-outline hover:text-on-surface transition-colors cursor-not-allowed" disabled="" type="button">
+                Resend SMS
+              </button>
+<span class="text-outline-variant font-body-sm">•</span>
+<button class="font-label-sm text-label-sm text-primary hover:text-primary-container transition-colors font-medium" type="button">
+                Request Call
+              </button>
+</div>
+</div>
+</div>
+<!-- Primary Action Trigger -->
+<div>
+<button class="w-full h-12 bg-primary-container hover:bg-primary text-on-primary font-label-md text-label-md rounded-lg shadow-md hover:shadow-lg transition-all active:scale-[0.99] flex items-center justify-center gap-space-sm" type="button">
+<span>Verify &amp; Access Workspace</span>
+<span class="material-symbols-outlined text-[1.25rem]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Right Column: Alternate MFA Methods & Telemetry Inspector -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Alternative MFA Authentication Pathways -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-space-lg flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<h2 class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Alternative Pathways</h2>
+<span class="font-label-sm text-[0.6875rem] uppercase font-bold text-primary bg-primary-fixed px-2 py-0.5 rounded-full">
+                Fallbacks Active
+              </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">
+              Having trouble receiving your clearance code? Choose a pre-authorized hardware or enterprise recovery protocol.
+            </p>
+<div class="flex flex-col gap-space-sm">
+<!-- Option 1: TOTP App -->
+<button class="w-full text-left p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-all flex items-center justify-between group" type="button">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[1.25rem]">phonelink_lock</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors">Authenticator App (TOTP)</h3>
+<p class="font-body-sm text-[0.75rem] text-on-surface-variant">Google Authenticator, Okta, 1Password</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary group-hover:translate-x-0.5 transition-all text-[1.125rem]">chevron_right</span>
+</button>
+<!-- Option 2: FIDO2 Hardware Key -->
+<button class="w-full text-left p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-all flex items-center justify-between group" type="button">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[1.25rem]">usb</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<h3 class="font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors">FIDO2 Hardware Key</h3>
+<span class="text-[0.625rem] bg-surface-container-highest px-1.5 py-0.2 rounded text-on-surface-variant font-medium">YubiKey 5Ci</span>
+</div>
+<p class="font-body-sm text-[0.75rem] text-on-surface-variant">Touch physical token when prompted</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary group-hover:translate-x-0.5 transition-all text-[1.125rem]">chevron_right</span>
+</button>
+<!-- Option 3: IT Emergency Bypass -->
+<button class="w-full text-left p-space-md rounded-lg bg-surface-container-low hover:bg-surface-container transition-all flex items-center justify-between group" type="button">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[1.25rem]">support_agent</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface group-hover:text-primary transition-colors">IT Emergency Bypass</h3>
+<p class="font-body-sm text-[0.75rem] text-on-surface-variant">Request timed emergency clearance ticket</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:text-primary group-hover:translate-x-0.5 transition-all text-[1.125rem]">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Secondary Help & Policy Footer -->
+<div class="pt-space-md mt-space-md bg-surface-container-low px-space-md py-space-sm rounded-lg flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline text-[1.125rem]">help_center</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Need admin assistance?</span>
+</div>
+<a class="font-label-sm text-label-sm text-primary hover:underline" href="#">IT Support</a>
+</div>
+</div>
+<!-- Enterprise Audit Telemetry Card -->
+<div class="bg-surface-container-low rounded-xl p-space-md shadow-sm">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold uppercase tracking-wider">
+                Audit Telemetry
+              </span>
+</div>
+
+</div>
+<div class="grid grid-cols-2 gap-space-sm bg-surface-container-lowest p-space-sm rounded-lg font-data-mono-md text-[0.75rem]">
+<div class="flex flex-col">
+<span class="text-outline font-label-sm text-[0.625rem] uppercase">Session Identifier</span>
+<span class="text-on-surface font-semibold select-all mt-0.5">—</span>
+</div>
+<div class="flex flex-col">
+<span class="text-outline font-label-sm text-[0.625rem] uppercase">Client IP Address</span>
+<span class="text-on-surface font-semibold select-all mt-0.5">—</span>
+</div>
+<div class="flex flex-col">
+<span class="text-outline font-label-sm text-[0.625rem] uppercase">Routing Enclave</span>
+<span class="text-on-surface font-semibold mt-0.5">—</span>
+</div>
+<div class="flex flex-col">
+<span class="text-outline font-label-sm text-[0.625rem] uppercase">Device Posture</span>
+<span class="text-secondary font-semibold mt-0.5 flex items-center gap-1">
+<span class="material-symbols-outlined text-[0.875rem]">check_circle</span> Compliant
+              </span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Simple countdown simulation for 45s resend timer
+  (function initTimer() {
+    let timeLeft = 45;
+    const timerElement = document.getElementById('timer-val');
+    if (!timerElement) return;
+
+    const interval = setInterval(() => {
+      timeLeft -= 1;
+      if (timeLeft <= 0) {
+        clearInterval(interval);
+        timerElement.textContent = '00s';
+      } else {
+        timerElement.textContent = `${timeLeft < 10 ? '0' : ''}${timeLeft}s`;
+      }
+    }, 1000);
+  })();
+</script></main></body></html>

@@ -1,0 +1,361 @@
+/* Enterprise One — AD Manager app styles (v2, 2026-11-17).
+ * The AD Manager UI is the HRMS dashboard design system: it links the
+ * HRMS stylesheets (/hrms-light.css / /hrms-dark.css, swapped by the
+ * theme boot script in each screen shell) and uses the same utility
+ * classes (bg-surface-container-lowest, font-label-md, space-space-lg
+ * ...). This file holds ONLY what those stylesheets do not provide:
+ * status badges, the toast, table chrome and form details. Light is
+ * the default theme; html.dark overrides keep the same layout in dark.
+ * Self-hosted, system fonts only (Inter comes from the HRMS font links
+ * in the screen shells, already allowed by the /adman/ CSP).
+ */
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+.muted { color: var(--adm-muted, #64748B); }
+.small { font-size: 12px; }
+.nowrap { white-space: nowrap; }
+code, .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 12px; }
+.adm-loading { padding: 24px 0; opacity: .7; }
+.adm-empty { padding: 12px 0; opacity: .7; }
+
+/* --- status badges (same palette as the HRMS directory) ----------------- */
+.adm-badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  font-size: 11px; font-weight: 600; line-height: 1;
+  border-radius: 999px; padding: 4px 10px; white-space: nowrap;
+}
+.adm-badge-ok { color: #166534; background: #DCFCE7; }
+.adm-badge-off { color: #475569; background: #F1F5F9; }
+.adm-badge-warn { color: #92400E; background: #FEF3C7; }
+.adm-badge-err { color: #991B1B; background: #FEE2E2; }
+.adm-badge-info { color: #1D4ED8; background: #DBEAFE; }
+html.dark .adm-badge-ok { color: #86EFAC; background: rgba(22, 101, 52, .45); }
+html.dark .adm-badge-off { color: #CBD5E1; background: rgba(71, 85, 105, .45); }
+html.dark .adm-badge-warn { color: #FCD34D; background: rgba(146, 64, 14, .45); }
+html.dark .adm-badge-err { color: #FCA5A5; background: rgba(153, 27, 27, .45); }
+html.dark .adm-badge-info { color: #93C5FD; background: rgba(29, 78, 216, .45); }
+
+/* --- notices (HRMS alert-card look) -------------------------------------- */
+.adm-notice {
+  border-radius: 12px; padding: 12px 14px; font-size: 13px;
+  margin-bottom: 16px; border: 1px solid transparent;
+  background: #FFFBEB; border-color: #FDE68A; color: #92400E;
+}
+.adm-notice.err { background: #FEF2F2; border-color: #FECACA; color: #991B1B; }
+.adm-notice.ok { background: #F0FDF4; border-color: #BBF7D0; color: #166534; }
+html.dark .adm-notice { background: rgba(146, 64, 14, .25); border-color: rgba(146, 64, 14, .5); color: #FCD34D; }
+html.dark .adm-notice.err { background: rgba(153, 27, 27, .3); border-color: rgba(153, 27, 27, .5); color: #FCA5A5; }
+html.dark .adm-notice.ok { background: rgba(22, 101, 52, .3); border-color: rgba(22, 101, 52, .5); color: #86EFAC; }
+
+/* --- tables (HRMS directory look) ---------------------------------------- */
+.adm-table-wrap { overflow-x: auto; }
+table.adm-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.adm-table th, .adm-table td {
+  text-align: left; padding: 10px 12px; vertical-align: middle;
+}
+.adm-table th {
+  font-size: 11px; font-weight: 700; letter-spacing: .04em;
+  text-transform: uppercase; opacity: .65; white-space: nowrap;
+  border-bottom: 1px solid rgba(0, 0, 0, .12);
+}
+.adm-table td { border-bottom: 1px solid rgba(0, 0, 0, .06); }
+.adm-table tr:last-child td { border-bottom: 0; }
+.adm-table tbody tr:hover { background: rgba(0, 0, 0, .02); }
+html.dark .adm-table th { border-bottom-color: rgba(255, 255, 255, .14); }
+html.dark .adm-table td { border-bottom-color: rgba(255, 255, 255, .07); }
+html.dark .adm-table tbody tr:hover { background: rgba(255, 255, 255, .03); }
+.adm-table td .dn { word-break: break-all; }
+.adm-cell-main { font-weight: 600; }
+.adm-cell-sub { font-size: 12px; opacity: .7; margin-top: 1px; }
+.adm-avatar {
+  width: 36px; height: 36px; border-radius: 999px; flex: none;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 600;
+  background: #E2E8F0; color: #0F172A;
+}
+html.dark .adm-avatar { background: #334155; color: #F1F5F9; }
+
+/* --- row actions: HRMS text buttons (blue Edit / red Delete) ------------- */
+.adm-row-actions { display: flex; gap: 2px; flex-wrap: wrap; align-items: center; }
+.adm-act {
+  cursor: pointer; font: inherit; font-size: 13px; font-weight: 600;
+  color: #004AC6; background: none; border: 0; padding: 2px 6px;
+}
+.adm-act:hover { text-decoration: underline; }
+.adm-act-danger { color: #DC2626; }
+.adm-act:disabled { opacity: .55; cursor: default; text-decoration: none; }
+
+/* --- buttons (HRMS primary / secondary) ---------------------------------- */
+.adm-btn {
+  font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+  border-radius: 8px; padding: 8px 14px;
+  background: #FFFFFF; color: #0B1C30; border: 1px solid #E2E8F0;
+  box-shadow: 0 1px 2px rgba(2, 6, 23, .05);
+}
+.adm-btn:hover { background: #F8FAFC; }
+.adm-btn-primary { background: #2563EB; border-color: #2563EB; color: #FFFFFF; box-shadow: 0 1px 4px rgba(37, 99, 235, .35); }
+.adm-btn-primary:hover { background: #1D4ED8; }
+.adm-btn:disabled { opacity: .55; cursor: default; }
+html.dark .adm-btn { background: #1E293B; color: #F1F5F9; border-color: #334155; }
+html.dark .adm-btn:hover { background: #273449; }
+html.dark .adm-btn-primary { background: #2563EB; border-color: #2563EB; color: #FFFFFF; }
+
+/* --- forms (HRMS input look) ---------------------------------------------- */
+.adm-form { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; }
+.adm-form label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 600; opacity: .85; }
+.adm-form input, .adm-form select {
+  font: inherit; font-size: 13px; padding: 8px 10px; height: 40px;
+  border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #0B1C30;
+  min-width: 180px;
+}
+.adm-form input:focus, .adm-form select:focus { outline: 2px solid rgba(37, 99, 235, .35); outline-offset: 0; border-color: #2563EB; }
+.adm-form input[type="checkbox"] { min-width: 0; width: 16px; height: 16px; }
+.adm-form .check { flex-direction: row; align-items: center; }
+html.dark .adm-form input, html.dark .adm-form select { background: #0F172A; color: #F1F5F9; border-color: #334155; }
+
+/* --- toast ----------------------------------------------------------------- */
+.adm-toast {
+  position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%);
+  background: #0B1C30; color: #FFFFFF; font-size: 13px; font-weight: 600;
+  border-radius: 10px; padding: 10px 16px; max-width: min(92vw, 640px);
+  box-shadow: 0 8px 24px rgba(2, 6, 23, .25); z-index: 80;
+  display: none; white-space: pre-wrap; word-break: break-word;
+}
+.adm-toast.show { display: block; }
+.adm-toast.err { background: #991B1B; }
+
+/* --- list chrome ------------------------------------------------------------ */
+.adm-list-head {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; flex-wrap: wrap; margin-bottom: 12px;
+}
+.adm-list-head h2 { font-size: 15px; font-weight: 600; margin: 0; }
+.adm-count { font-size: 12px; opacity: .7; }
+
+@media (max-width: 760px) {
+  .adm-form input, .adm-form select { min-width: 0; width: 100%; }
+  .adm-form label { flex: 1 1 100%; }
+}
+
+/* --- GPO settings editor (v3, 2026-11-17) ---------------------------------- */
+/* Inputs outside .adm-form (editor fields share the HRMS input look). */
+.adm-input {
+  font: inherit; font-size: 13px; padding: 8px 10px; min-height: 40px;
+  border: 1px solid #CBD5E1; border-radius: 8px; background: #FFFFFF; color: #0B1C30;
+  width: 100%;
+}
+.adm-input:focus { outline: 2px solid rgba(37, 99, 235, .35); outline-offset: 0; border-color: #2563EB; }
+.adm-input:disabled { opacity: .55; cursor: default; }
+textarea.adm-input { min-height: 0; resize: vertical; }
+html.dark .adm-input { background: #0F172A; color: #F1F5F9; border-color: #334155; }
+.adm-field { display: flex; flex-direction: column; gap: 4px; font-size: 12px; font-weight: 600; opacity: .85; margin: 8px 0; }
+.adm-field .adm-input { font-weight: 400; opacity: 1; }
+.adm-check { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; margin: 10px 0; cursor: pointer; }
+.adm-check input[type="checkbox"] { width: 16px; height: 16px; flex: none; }
+
+/* Scope tabs (Computer / User configuration). */
+.adm-tabs { display: flex; gap: 4px; flex-wrap: wrap; margin-bottom: 16px; border-bottom: 1px solid rgba(0, 0, 0, .12); }
+html.dark .adm-tabs { border-bottom-color: rgba(255, 255, 255, .14); }
+.adm-tabs button {
+  font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+  padding: 10px 16px; background: none; border: 0; border-bottom: 2px solid transparent;
+  color: #475569; margin-bottom: -1px;
+}
+.adm-tabs button:hover { color: #0B1C30; }
+.adm-tabs button.active { color: #2563EB; border-bottom-color: #2563EB; }
+html.dark .adm-tabs button { color: #94A3B8; }
+html.dark .adm-tabs button:hover { color: #F1F5F9; }
+html.dark .adm-tabs button.active { color: #60A5FA; border-bottom-color: #60A5FA; }
+
+/* Segmented Enabled / Disabled / Not Configured control. */
+.adm-seg { display: inline-flex; border: 1px solid #CBD5E1; border-radius: 8px; overflow: hidden; flex: none; }
+.adm-seg button {
+  font: inherit; font-size: 12px; font-weight: 600; cursor: pointer;
+  padding: 6px 12px; background: #FFFFFF; color: #475569; border: 0;
+  border-right: 1px solid #CBD5E1;
+}
+.adm-seg button:last-child { border-right: 0; }
+.adm-seg button:hover { background: #F1F5F9; }
+.adm-seg button.active { background: #2563EB; color: #FFFFFF; }
+.adm-seg button:disabled { opacity: .55; cursor: default; }
+html.dark .adm-seg { border-color: #334155; }
+html.dark .adm-seg button { background: #0F172A; color: #CBD5E1; border-right-color: #334155; }
+html.dark .adm-seg button:hover { background: #1E293B; }
+html.dark .adm-seg button.active { background: #2563EB; color: #FFFFFF; }
+
+/* Administrative Templates tree. */
+.adm-cat {
+  font-size: 11px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase;
+  opacity: .65; margin: 20px 0 4px; padding-top: 12px;
+  border-top: 1px solid rgba(0, 0, 0, .08);
+}
+html.dark .adm-cat { border-top-color: rgba(255, 255, 255, .08); }
+.adm-cat:first-child { margin-top: 4px; padding-top: 0; border-top: 0; }
+.adm-setting { padding: 12px 0; border-bottom: 1px solid rgba(0, 0, 0, .06); }
+.adm-setting:last-child { border-bottom: 0; }
+html.dark .adm-setting { border-bottom-color: rgba(255, 255, 255, .07); }
+.adm-setting-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.adm-setting-val { margin-top: 10px; max-width: 560px; }
+
+/* Managed bookmarks rows. */
+.adm-bm-row { display: grid; grid-template-columns: 1fr 2fr auto; gap: 8px; align-items: center; margin: 8px 0; }
+
+/* Sticky save bar at the bottom of the editor. */
+.adm-savebar {
+  position: sticky; bottom: 0; z-index: 30;
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  margin-top: 16px; padding: 12px 14px; border-radius: 12px;
+  background: #FFFFFF; border: 1px solid #E2E8F0; box-shadow: 0 -4px 16px rgba(2, 6, 23, .08);
+}
+html.dark .adm-savebar { background: #1E293B; border-color: #334155; }
+.adm-dirty { font-size: 13px; font-weight: 600; color: #92400E; }
+html.dark .adm-dirty { color: #FCD34D; }
+
+@media (max-width: 560px) {
+  /* 390px phone width: segmented controls and bookmark rows stack. */
+  .adm-setting-head { flex-direction: column; }
+  .adm-seg { max-width: 100%; }
+  .adm-seg button { padding: 6px 9px; }
+  .adm-bm-row { grid-template-columns: 1fr; }
+  .adm-tabs button { padding: 10px 10px; }
+  .adm-savebar .adm-btn { flex: 1 1 auto; }
+}
+
+
+/* --- Theme-bundle gap fill (BROWSER-PROOF FIX, 2026-11-17) -------------
+ * /hrms-dark.css is a separately built Tailwind bundle whose content
+ * scan never saw the AD Manager shell, so it lacks utilities the shell
+ * relies on — while /hrms-light.css has them all. Measured 2026-11-17
+ * (every class used by static/adman/screens/*.html + bridge.js,
+ * checked against both bundles): dark is missing -translate-x-full,
+ * ALL md:* responsive utilities, dark:hidden / dark:block, lg:block,
+ * sm:block, bg-background and ~25 more; light is missing only w-56 /
+ * top-12 / bg-surface-container-lowest/95 / the sidebar shadow (the
+ * Quick Action menu and header translucency). Consequence in dark at
+ * desktop width: the sidebar could never slide off-canvas
+ * (-translate-x-full absent) nor dock at md (md:translate-x-0 absent),
+ * so it sat as a fixed overlay covering the content with its md:hidden
+ * close button visible; the header (md:left-72) and main (md:pl-72)
+ * were never offset, so both were clipped under it; and with no
+ * bg-background the page fell back to the browser default white while
+ * the dark text tokens are near-white, so text washed out.
+ * Fixed HERE (adman-owned, loaded after the theme sheet on every
+ * adman screen) instead of editing the shared hrms-dark.css build
+ * artifact, whose other consumers were built against it. Values below
+ * are copied verbatim from the light bundle where the utility is
+ * theme-independent; colour values are given per theme (light value,
+ * then an html.dark override taken from the dark bundle's own tokens).
+ * Re-defining a utility light already has is harmless (same value).
+ * The sidebar is NOT hidden: at md+ it docks at the left
+ * (md:translate-x-0) exactly as in light, and below md it keeps the
+ * working off-canvas behaviour (-translate-x-full + hamburger).
+ */
+
+/* Base utilities missing from the dark bundle (some also from light). */
+.-translate-x-full { transform: translateX(-100%); }
+.translate-x-0 { transform: translateX(0); }
+.flex-none { flex: none; }
+.h-screen { height: 100vh; }
+.w-auto { width: auto; }
+.w-px { width: 1px; }
+.w-56 { width: 14rem; }
+.top-12 { top: 3rem; }
+.ml-auto { margin-left: auto; }
+.m-space-sm { margin: .5rem; }
+.mx-space-xs { margin-left: .25rem; margin-right: .25rem; }
+.pl-space-xs { padding-left: .25rem; }
+.left-space-md { left: 1rem; }
+.right-space-sm { right: .5rem; }
+.pr-14 { padding-right: 3.5rem; }
+.max-w-2xl { max-width: 42rem; }
+.max-w-\[1600px\] { max-width: 1600px; }
+.object-contain { object-fit: contain; }
+.ease-in-out { transition-timing-function: cubic-bezier(.4, 0, .2, 1); }
+.backdrop-blur-sm { -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+.font-display-hero { font-family: Inter, system-ui, sans-serif; }
+.text-display-hero { font-size: 2.25rem; font-weight: 700; letter-spacing: -.025em; line-height: 2.75rem; }
+.shadow-\[0_1px_8px_rgba\(0\,0\,0\,0\.04\)\] { box-shadow: 0 1px 8px rgba(0, 0, 0, .04); }
+.active\:scale-\[0\.985\]:active { transform: scale(.985); }
+
+/* Colour utilities: light value, then the dark-bundle token. */
+.bg-background { background-color: rgb(250 248 255); }
+html.dark .bg-background { background-color: rgb(11 19 38); }
+.text-on-surface-variant\/70 { color: rgba(67, 70, 85, .7); }
+html.dark .text-on-surface-variant\/70 { color: rgba(194, 198, 214, .7); }
+.bg-outline-variant\/30 { background-color: rgba(195, 198, 215, .3); }
+html.dark .bg-outline-variant\/30 { background-color: rgba(66, 71, 84, .3); }
+.bg-surface-container-lowest\/95 { background-color: rgba(255, 255, 255, .95); }
+html.dark .bg-surface-container-lowest\/95 { background-color: rgba(6, 14, 32, .95); }
+.bg-inverse-surface\/40 { background-color: rgba(40, 48, 68, .4); }
+html.dark .bg-inverse-surface\/40 { background-color: rgba(0, 0, 0, .55); }
+.focus\:ring-primary\/20:focus { --tw-ring-color: rgba(0, 74, 198, .2); }
+html.dark .focus\:ring-primary\/20:focus { --tw-ring-color: rgba(173, 198, 255, .2); }
+.focus\:bg-surface-container-lowest:focus { background-color: rgb(255 255 255); }
+html.dark .focus\:bg-surface-container-lowest:focus { background-color: rgb(6 14 32); }
+.placeholder\:text-on-surface-variant\/70::placeholder { color: rgba(67, 70, 85, .7); }
+.placeholder\:text-on-surface-variant\/70::-moz-placeholder { color: rgba(67, 70, 85, .7); }
+html.dark .placeholder\:text-on-surface-variant\/70::placeholder { color: rgba(194, 198, 214, .7); }
+html.dark .placeholder\:text-on-surface-variant\/70::-moz-placeholder { color: rgba(194, 198, 214, .7); }
+.ring-surface-container-high { --tw-ring-color: rgb(226 231 255); }
+html.dark .ring-surface-container-high { --tw-ring-color: rgb(34 42 61); }
+
+/* dark: variants (the light bundle scopes these as :is(.dark *); the
+ * theme class lives on <html>, so html.dark is equivalent here). */
+html.dark .dark\:hidden { display: none; }
+html.dark .dark\:block { display: block; }
+
+/* Responsive utilities missing from the dark bundle. Keep this block
+ * AFTER the base .-translate-x-full rule above: at md+ width the
+ * md:translate-x-0 rule must win over it so the sidebar docks. */
+@media (min-width: 640px) {
+  .sm\:block { display: block; }
+}
+@media (min-width: 768px) {
+  .md\:translate-x-0 { transform: translateX(0); }
+  .md\:hidden { display: none; }
+  .md\:left-72 { left: 18rem; }
+  .md\:pl-72 { padding-left: 18rem; }
+  .md\:p-space-lg { padding: 1.5rem; }
+  .md\:p-space-xl { padding: 2rem; }
+  .md\:px-space-lg { padding-left: 1.5rem; padding-right: 1.5rem; }
+  .md\:gap-space-sm { gap: .5rem; }
+}
+@media (min-width: 1024px) {
+  .lg\:block { display: block; }
+}
+
+/* --- reset-password modal ------------------------------------------------- */
+.adm-modal-overlay {
+  position: fixed; inset: 0; z-index: 90;
+  background: rgba(2, 6, 23, .55);
+  display: flex; align-items: center; justify-content: center;
+  padding: 16px;
+}
+.adm-modal {
+  background: #FFFFFF; color: #0B1C30;
+  border-radius: 12px; padding: 20px;
+  width: 100%; max-width: 480px;
+  max-height: calc(100vh - 32px); overflow-y: auto;
+  box-shadow: 0 16px 48px rgba(2, 6, 23, .35);
+}
+.adm-modal h3 { margin: 0 0 4px; font-size: 16px; }
+.adm-modal-user { word-break: break-all; font-size: 12px; margin: 0 0 8px; opacity: .75; }
+.adm-modal-hint { font-size: 12px; opacity: .7; margin: 0 0 12px; }
+.adm-modal-form { flex-direction: column; align-items: stretch; }
+.adm-modal-form label { width: 100%; }
+.adm-pw-wrap { display: flex; gap: 8px; align-items: center; }
+.adm-pw-wrap input { flex: 1; min-width: 0; }
+.adm-pw-toggle { flex: none; padding: 8px 10px; }
+.adm-modal-error {
+  border-radius: 8px; padding: 8px 10px; font-size: 13px;
+  background: #FEF2F2; border: 1px solid #FECACA; color: #991B1B;
+}
+.adm-modal-actions { display: flex; gap: 10px; justify-content: flex-end; }
+html.dark .adm-modal { background: #1E293B; color: #F1F5F9; }
+html.dark .adm-modal-error { background: rgba(153, 27, 27, .3); border-color: rgba(153, 27, 27, .5); color: #FCA5A5; }
+@media (max-width: 390px) {
+  .adm-modal-overlay { padding: 8px; }
+  .adm-modal { padding: 16px; max-width: 100%; }
+  .adm-modal-actions { flex-direction: column; }
+  .adm-modal-actions .adm-btn { width: 100%; }
+}

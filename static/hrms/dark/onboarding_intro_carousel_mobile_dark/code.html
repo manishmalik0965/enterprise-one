@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_blank" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;min-height:100vh;margin:0;padding:0;background-color:#0b1326;color:#dae2fd;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}}::-webkit-scrollbar{display:none;}</style><link rel="stylesheet" href="/hrms-dark.css"/><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md text-body-md flex flex-col min-h-screen pt-safe pb-safe selection:bg-primary-container selection:text-on-primary-container"><main class="flex-1 flex flex-col relative w-full bg-surface"><div class="flex flex-col w-full relative select-none">
+<!-- Atmospheric Background Glow Elements -->
+<div class="absolute -top-12 -left-16 w-56 h-56 rounded-full bg-primary-container/20 blur-3xl pointer-events-none"></div>
+<div class="absolute top-72 -right-12 w-64 h-64 rounded-full bg-tertiary-container/15 blur-3xl pointer-events-none"></div>
+<!-- Header Navigation: Brand Emblem & Quick Skip -->
+<header class="flex items-center justify-between px-margin pt-space-md pb-space-sm relative z-10">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">shield_with_heart</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Enterprise One</span>
+<span class="px-1.5 py-0.5 rounded-full bg-primary-container/20 text-primary font-label-sm text-[10px] tracking-wide">Enterprise One</span>
+</div>
+</div>
+</div>
+<button class="px-space-md py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md active:bg-surface-bright transition-colors" type="button">
+      Skip
+    </button>
+</header>
+<!-- Interactive Slide Show Container -->
+<section class="flex flex-col px-margin mt-space-sm relative z-10" id="carouselWrapper">
+<!-- Visual Stage / Layered Operations Deck -->
+<div class="w-full relative rounded-xl bg-surface-container-low p-space-lg shadow-xl overflow-hidden min-h-[268px] flex flex-col justify-between">
+<!-- Ambient Graphic Pattern -->
+<div class="absolute inset-0 bg-gradient-to-br from-primary-container/10 via-transparent to-tertiary-container/5 pointer-events-none"></div>
+<!-- Floating Telemetry Glass Badges (Simulated Live Dashboard) -->
+<div class="flex items-center justify-between relative z-10">
+<div class="flex items-center gap-space-xs px-2.5 py-1 rounded-full bg-surface-container-high shadow-sm">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-tertiary">GPS Beacon Active</span>
+</div>
+<div class="flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-high shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[14px]">bolt</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Instant Sync</span>
+</div>
+</div>
+<!-- Center Dynamic Illustration: Modular HR Operations Card Stack -->
+<div class="my-space-md relative flex flex-col gap-2.5 z-10">
+<!-- Live Geo-Attendance Card -->
+<div class="w-full bg-surface-container rounded-lg p-2.5 flex items-center justify-between shadow-md">
+<div class="flex items-center gap-space-sm min-w-0">
+<div class="w-9 h-9 rounded-lg bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[20px]">location_on</span>
+</div>
+<div class="min-w-0 flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface truncate">Silicon Quad Core</span>
+<span class="px-1.5 py-0.2 rounded bg-tertiary-container/20 text-tertiary font-label-sm text-[10px]">Within 15m</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant truncate">Auto check-in verified at 08:58 AM</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-tertiary text-[20px] shrink-0">check_circle</span>
+</div>
+
+</div>
+</div>
+<!-- Carousel Editorial Copy -->
+<div class="mt-space-lg flex flex-col gap-1.5 text-left">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight" id="slideHeadline">
+        Smart Workforce Operations in Real Time
+      </h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed" id="slideSubtitle">
+        Streamline leave approvals, attendance telemetry, automated payroll, and team performance tracking with enterprise-grade security.
+      </p>
+</div>
+<!-- Pagination Indicators (Pill Tracker) -->
+<div class="flex items-center gap-2 mt-space-md" id="carouselIndicators">
+<button aria-label="Slide 1" class="h-1.5 w-7 rounded-full bg-primary-container transition-all duration-300" type="button"></button>
+<button aria-label="Slide 2" class="h-1.5 w-2 rounded-full bg-surface-container-high transition-all duration-300" type="button"></button>
+<button aria-label="Slide 3" class="h-1.5 w-2 rounded-full bg-surface-container-high transition-all duration-300" type="button"></button>
+</div>
+</section>
+<!-- Feature Highlights Section: Enterprise Value Pillars -->
+<section class="flex flex-col gap-2.5 px-margin mt-space-lg relative z-10">
+<div class="flex items-center justify-between mb-0.5">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline">Included Enterprise Modules</span>
+<span class="font-label-sm text-label-sm text-primary">All Systems Nominal</span>
+</div>
+<!-- Feature Card 1: Geo-Fence -->
+<div class="flex items-center gap-space-md p-space-md rounded-xl bg-surface-container-low shadow-sm active:bg-surface-container transition-colors">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary text-[22px]">radar</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">Smart Geo-Fenced Check-in</span>
+<span class="font-label-sm text-[11px] text-tertiary font-medium">GPS Ready</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Instant punch-in upon office radius detection.</p>
+</div>
+</div>
+<!-- Feature Card 2: 1-Tap Payroll -->
+<div class="flex items-center gap-space-md p-space-md rounded-xl bg-surface-container-low shadow-sm active:bg-surface-container transition-colors">
+<div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary-fixed text-[22px]">receipt_long</span>
+</div>
+<div class="flex flex-col min-w-0 flex-1">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">1-Tap Payroll &amp; Tax Slips</span>
+<span class="font-label-sm text-[11px] text-primary font-medium">Direct ACH</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Automated compliance, instant disbursals, and W-2 vault.</p>
+</div>
+</div>
+</section>
+<!-- Bottom CTA Actions & Credentials -->
+<section class="flex flex-col px-margin mt-space-xl pb-space-lg gap-space-md relative z-10">
+<!-- Primary CTA -->
+<button class="w-full py-3.5 px-space-xl rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-headline-sm font-semibold flex items-center justify-center gap-2 shadow-lg hover:brightness-110 active:scale-[0.99] transition-all" type="button">
+<span>Get Started</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<!-- Secondary Sign In Action -->
+<div class="flex items-center justify-center gap-1.5 py-1">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Already an employee?</span>
+<button class="font-label-lg text-label-lg text-primary hover:underline transition-all" type="button">
+        Sign In
+      </button>
+</div>
+<!-- Security Micro Footer -->
+<div class="flex items-center justify-center gap-1.5 pt-space-xs text-outline">
+<span class="material-symbols-outlined text-[14px]">lock</span>
+<span class="font-label-sm text-[11px] tracking-tight">Enterprise One — KNKP Travels Pvt. Ltd.</span>
+</div>
+</section>
+</div>
+<script>
+  (function() {
+    const slides = [
+      {
+        headline: "Smart Workforce Operations in Real Time",
+        subtitle: "Streamline leave approvals, attendance telemetry, automated payroll, and team performance tracking with enterprise-grade security."
+      },
+      {
+        headline: "Instant Geolocation & Dynamic Rosters",
+        subtitle: "Zero-latency clock-ins with perimeter fencing, team scheduling automation, and automated shift swapping."
+      },
+      {
+        headline: "Compliant Global Payroll Automation",
+        subtitle: "Multi-currency tax slips, instantaneous bank transfers, and automated local labor policy compliance."
+      }
+    ];
+
+    let currentSlide = 0;
+    const headlineEl = document.getElementById("slideHeadline");
+    const subtitleEl = document.getElementById("slideSubtitle");
+    const indicatorButtons = document.querySelectorAll("#carouselIndicators button");
+
+    function renderSlide(index) {
+      currentSlide = index;
+      if (headlineEl && subtitleEl) {
+        headlineEl.textContent = slides[index].headline;
+        subtitleEl.textContent = slides[index].subtitle;
+      }
+      indicatorButtons.forEach((btn, i) => {
+        if (i === index) {
+          btn.className = "h-1.5 w-7 rounded-full bg-primary-container transition-all duration-300";
+        } else {
+          btn.className = "h-1.5 w-2 rounded-full bg-surface-container-high transition-all duration-300";
+        }
+      });
+    }
+
+    indicatorButtons.forEach((btn, idx) => {
+      btn.addEventListener("click", () => renderSlide(idx));
+    });
+
+    let autoTimer = setInterval(() => {
+      renderSlide((currentSlide + 1) % slides.length);
+    }, 4500);
+
+    const carouselWrapper = document.getElementById("carouselWrapper");
+    if (carouselWrapper) {
+      carouselWrapper.addEventListener("touchstart", () => clearInterval(autoTimer), { passive: true });
+    }
+  })();
+</script></main></body></html>
