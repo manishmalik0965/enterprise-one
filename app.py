@@ -4641,7 +4641,7 @@ class H(BaseHTTPRequestHandler):
             return self.api_oidc_login(query)
         if path == "/api/v1/auth/oidc/callback" and self.command == "GET":
             return self.api_oidc_callback(query)
-        if path == "/api/v1/auth/oidc/logout" and self.command in ("GET", "POST"):
+        if path == "/api/v1/auth/oidc/logout" and self.command == "POST":
             return self.api_oidc_logout()
         if path == "/api/v1/auth/oidc/config" and self.command == "GET":
             return self.api_oidc_config()
@@ -8254,14 +8254,34 @@ class H(BaseHTTPRequestHandler):
             _user, _sess = None, None
         _id_token = ""
         if _sess:
+            # CODERABBIT (2026-12-03, PR #1): this route is POST-only
+            # and CSRF-protected. It used to accept GET, and the
+            # e1_session cookie is SameSite=Lax, so a cross-site
+            # top-level navigation could revoke EVERY session for the
+            # account (not just the presenting one) and make the E1
+            # network gate deny the user on all their PCs. Require the
+            # same X-CSRF-Token check need_auth() applies to POSTs
+            # before any revocation runs. The UI Sign out button uses
+            # POST /api/v1/auth/logout instead, so nothing in the app
+            # calls this route by GET.
+            if self.headers.get("X-CSRF-Token") != _sess["csrf"]:
+                return self.send_json(403, {"error": "csrf check failed"})
             _id_token = _oidc_token_pop(_sess["id"])
             # E1-GATE (2026-12-03): logout revokes ALL sessions for this
             # user, not just the current one — so a sign-out anywhere
             # ends the sign-in everywhere, and the network gate sees the
             # user as signed out.
-            q("UPDATE sessions SET revoked=1 WHERE user_id=?", (_user["id"],))
+            # CODERABBIT (2026-12-03, PR #1): use the session's
+            # user_id, not _user["id"]. current_user() returns
+            # (None, s) when the account is disabled but the session
+            # is live, and _user["id"] raised, so logout 500'd without
+            # revoking the session or clearing the cookie — and the
+            # session became usable again if the account was re-enabled.
+            q("UPDATE sessions SET revoked=1 WHERE user_id=?", (_sess["user_id"],))
             if _user:
                 audit("user", _user["id"], "logout", "session", _sess["id"], "ok", "", self.corr, "auth=oidc")
+            else:
+                audit("user", _sess["user_id"], "logout", "session", _sess["id"], "ok", "", self.corr, "auth=oidc disabled-account")
         _target = OIDC_POST_LOGOUT_REDIRECT_URI
         _doc = _oidc_discovery()
         if _doc:
