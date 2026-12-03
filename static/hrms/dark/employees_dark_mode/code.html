@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link rel="stylesheet" href="/hrms-dark.css"/></head><body class="bg-surface font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest z-50 flex flex-col justify-between py-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.35)]"><div class="flex flex-col"><div class="px-space-lg pb-space-lg flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center shadow-[0_0_12px_rgba(77,142,255,0.45)]"><span class="material-symbols-outlined text-on-primary-container text-[20px]">hub</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">Enterprise One</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-none mt-1">HRMS</span></div></div></div><div class="overflow-y-auto flex-1 px-space-sm"><div class="mb-space-lg"><div class="px-space-md py-space-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">Main</div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-[0_0_10px_rgba(77,142,255,0.25)]"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span>Dashboard</a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm transition-colors bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-[0_0_10px_rgba(77,142,255,0.25)]" data-path="employees" href="#"><span class="material-symbols-outlined text-[20px]">badge</span>Employees</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="attendance" href="#"><span class="material-symbols-outlined text-[20px]">schedule</span>Attendance</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="leave-management" href="#"><span class="material-symbols-outlined text-[20px]">event_available</span>Leave Management</a></nav></div><div class="mb-space-lg"><div class="px-space-md py-space-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">Talent & Reward</div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-[0_0_10px_rgba(77,142,255,0.25)]"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="recruitment" href="#"><span class="material-symbols-outlined text-[20px]">person_search</span>Recruitment</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="performance" href="#"><span class="material-symbols-outlined text-[20px]">trending_up</span>Performance</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="payroll" href="#"><span class="material-symbols-outlined text-[20px]">payments</span>Payroll</a></nav></div><div><div class="px-space-md py-space-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">System & Personal</div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-[0_0_10px_rgba(77,142,255,0.25)]"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="employee-profile" href="#"><span class="material-symbols-outlined text-[20px]">account_box</span>Employee Profile</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="reports" href="#"><span class="material-symbols-outlined text-[20px]">analytics</span>Reports</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span>Settings</a></nav></div></div></div><div class="px-space-sm pt-space-md"><div class="bg-surface-container-low p-space-md rounded-xl flex items-center justify-between"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface-variant">Active Workspace</span><span class="font-headline-sm text-headline-sm text-on-surface font-semibold" id="hrms-seats-badge">— Seats</span></div><span class="font-label-sm text-label-sm bg-tertiary-container text-on-tertiary-container px-space-sm py-0.5 rounded-full">Enterprise</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.3)] z-40 flex items-center justify-between px-gutter-desktop"><div class="flex-1 max-w-xl"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-3 text-outline text-[20px]">search</span><input class="w-full h-10 bg-surface-container-low text-on-surface placeholder:text-outline font-body-sm text-body-sm pl-10 pr-4 rounded-lg focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Search employees, reports, policies, or actions... ⌘K" type="text"/></div></div><div class="flex items-center gap-space-md ml-space-lg"><div class="flex items-center bg-surface-container-low p-1 rounded-lg"><button aria-label="Theme indicator" class="px-space-sm py-1 rounded bg-surface-container text-on-surface flex items-center"><span class="material-symbols-outlined text-[18px]">dark_mode</span></button></div><button class="h-9 px-space-md bg-primary-container text-on-primary-container font-label-md text-label-md rounded-lg flex items-center gap-1 shadow-[0_0_12px_rgba(77,142,255,0.35)] hover:bg-primary transition-colors"><span class="material-symbols-outlined text-[18px]">add</span>Quick Action<span class="material-symbols-outlined text-[16px]">expand_more</span></button><button aria-label="Notifications" class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><button aria-label="Help" class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">help</span></button><div class="flex items-center gap-space-sm pl-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden xl:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface leading-tight" id="hrms-user-name">—</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight" id="hrms-user-role"></span></div></div></div></header><main class="relative pt-16 bg-surface min-h-screen w-full px-gutter-desktop py-space-xl"><div class="flex flex-col w-full">
+<!-- Controls Bar & Actions -->
+<div class="flex flex-wrap items-center justify-between gap-space-md mb-space-lg">
+<div class="flex flex-wrap items-center gap-space-sm">
+<div class="relative">
+<select aria-label="Filter by department" class="appearance-none h-[38px] pl-3 pr-8 bg-surface-container-low text-on-surface font-label-md text-label-md rounded-lg focus:outline-none focus:bg-surface-container-high transition-colors cursor-pointer shadow-sm">
+<option>All Departments</option>
+<option>Engineering</option>
+<option>Sales</option>
+<option>HR</option>
+<option>Finance</option>
+<option>Operations</option>
+<option>Marketing</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-2 top-2.5 text-on-surface-variant text-[18px]">expand_more</span>
+</div>
+<div class="relative">
+<select aria-label="Filter by employment type" class="appearance-none h-[38px] pl-3 pr-8 bg-surface-container-low text-on-surface font-label-md text-label-md rounded-lg focus:outline-none focus:bg-surface-container-high transition-colors cursor-pointer shadow-sm">
+<option>Employment Type</option>
+<option>Full Time</option>
+<option>Contract</option>
+<option>Part Time</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-2 top-2.5 text-on-surface-variant text-[18px]">expand_more</span>
+</div>
+<div class="relative">
+<select aria-label="Filter by status" class="appearance-none h-[38px] pl-3 pr-8 bg-surface-container-low text-on-surface font-label-md text-label-md rounded-lg focus:outline-none focus:bg-surface-container-high transition-colors cursor-pointer shadow-sm">
+<option>Status: All</option>
+<option>Active</option>
+<option>On Leave</option>
+<option>Probation</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-2 top-2.5 text-on-surface-variant text-[18px]">expand_more</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="h-[38px] px-3.5 bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md rounded-lg flex items-center gap-1.5 transition-colors shadow-sm" id="hrms-emp-export">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+<span class="hidden sm:inline">Export</span>
+</button>
+<button class="h-[38px] px-4 bg-primary-container text-on-primary-container hover:bg-primary font-label-md text-label-md rounded-lg flex items-center gap-1.5 shadow-[0_0_14px_rgba(77,142,255,0.4)] transition-all transform active:scale-95" id="add-employee-btn" onclick="document.getElementById('add-modal').classList.remove('hidden')" type="button">
+<span class="material-symbols-outlined text-[20px]">person_add</span>
+<span>Add Employee</span>
+</button>
+</div>
+</div>
+<!-- Metric Summary Tiles -->
+<div class="grid grid-cols-2 gap-space-md mb-space-lg">
+<!-- Total Employees -->
+<div class="bg-surface-container-low p-4 rounded-xl flex items-center gap-3.5 shadow-sm hover:bg-surface-container transition-colors">
+<div class="w-11 h-11 rounded-lg bg-primary/10 text-primary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">groups</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-display-lg text-display-lg text-on-surface tracking-tight leading-tight" id="hrms-emp-total">287</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">Total Employees</span>
+</div>
+</div>
+<!-- New This Month -->
+<div class="bg-surface-container-low p-4 rounded-xl flex items-center gap-3.5 shadow-sm hover:bg-surface-container transition-colors">
+<div class="w-11 h-11 rounded-lg bg-tertiary/15 text-tertiary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-baseline gap-1.5">
+<span class="font-display-lg text-display-lg text-on-surface tracking-tight leading-tight" id="hrms-emp-new">52</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">New This Month</span>
+</div>
+</div>
+</div>
+<!-- Main Content Grid -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
+<!-- Left 8.5 Columns: Employee Table Container -->
+<div class="xl:col-span-8 2xl:col-span-9 bg-surface-container-low rounded-xl shadow-md overflow-hidden flex flex-col">
+<!-- Search and Quick Action Toolbar -->
+<div class="p-space-md bg-surface-container flex flex-wrap items-center justify-between gap-space-md">
+<div class="relative flex-1 min-w-[260px] max-w-md">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-on-surface-variant text-[20px]">search</span>
+<input class="w-full h-[38px] bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-sm text-body-sm pl-10 pr-3 rounded-lg focus:outline-none focus:ring-1 focus:ring-primary shadow-inner" id="employee-table-search" placeholder="Search employees by name, department, role, or ID..." type="text"/>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span>Sort by:</span>
+<button class="bg-surface-container-low hover:bg-surface-container-high px-2.5 py-1.5 rounded-lg text-on-surface font-label-md text-label-md flex items-center gap-1 transition-colors">
+<span>Name (A-Z)</span>
+<span class="material-symbols-outlined text-[16px]">arrow_drop_down</span>
+</button>
+</div>
+</div>
+<!-- High-Density Data Table -->
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left border-collapse min-w-[840px]">
+<thead>
+<tr class="bg-surface-container-lowest text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider h-11">
+<th class="w-10 px-4 py-2">
+<input aria-label="Select all employees" class="w-4 h-4 rounded bg-surface-container text-primary-container focus:ring-0 cursor-pointer" type="checkbox"/>
+</th>
+<th class="w-12 px-3 py-2 text-outline">#</th>
+<th class="px-4 py-2">Employee</th>
+<th class="px-4 py-2">Role</th>
+<th class="px-4 py-2">Department</th>
+<th class="px-4 py-2">Location</th>
+<th class="px-3 py-2">Type</th>
+<th class="px-4 py-2">Status</th>
+<th class="px-4 py-2">Join Date</th>
+<th class="w-12 px-3 py-2 text-center">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container font-body-sm text-body-sm">
+<tr class="hover:bg-surface-container-high transition-colors cursor-pointer group">
+<td class="px-4 py-3">—</td>
+<td class="px-3 py-3 font-data-mono text-data-mono text-outline">—</td>
+<td class="px-4 py-3">Loading employees…</td>
+<td class="px-4 py-3 font-medium text-on-surface">—</td>
+<td class="px-4 py-3">—</td>
+<td class="px-4 py-3 text-on-surface-variant">—</td>
+<td class="px-3 py-3 text-on-surface-variant">—</td>
+<td class="px-4 py-3">—</td>
+<td class="px-4 py-3 font-data-mono text-data-mono text-on-surface-variant">—</td>
+<td class="px-3 py-3 text-center">—</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination Footbar -->
+<div class="p-space-md bg-surface-container flex flex-wrap items-center justify-between gap-space-md font-label-sm text-label-sm text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span>Showing</span>
+<span class="font-semibold text-on-surface">1</span>
+<span>to</span>
+<span class="font-semibold text-on-surface" id="hrms-emp-showing-to">8</span>
+<span>of</span>
+<span class="font-semibold text-on-surface" id="hrms-emp-showing-total">287</span>
+<span>employees</span>
+</div>
+<div class="relative ml-2">
+<select aria-label="Select rows per page" class="appearance-none h-8 pl-3 pr-7 bg-surface-container-low text-on-surface rounded-lg focus:outline-none cursor-pointer">
+<option>10 / page</option>
+<option>25 / page</option>
+<option>50 / page</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-1.5 top-1.5 text-on-surface-variant text-[18px]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Right 3.5 Columns: Summary & Department Breakdown Sidebar -->
+<div class="xl:col-span-4 2xl:col-span-3 flex flex-col gap-space-lg">
+<!-- Selected Employee Profile Panel -->
+<div class="bg-surface-container-low p-space-lg rounded-xl shadow-md flex flex-col items-center text-center relative overflow-hidden" id="quick-profile-panel">
+<div class="absolute top-0 left-0 right-0 h-16 bg-gradient-to-r from-primary-container/20 to-secondary-container/20"></div>
+<!-- Profile Avatar & Badge -->
+<div class="relative mt-2 mb-3">
+<div class="w-20 h-20 rounded-full ring-4 ring-surface-container-low overflow-hidden bg-primary/20 shadow-lg">
+<div class="w-full h-full flex items-center justify-center font-headline-md text-headline-md text-on-surface font-semibold" id="detail-avatar">—</div>
+</div>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface leading-tight" id="detail-name">Select an employee</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-data-mono mb-2" id="detail-empid">—</span>
+<div class="mb-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full font-label-sm text-label-sm bg-tertiary-container/30 text-tertiary font-medium" id="detail-status">—</span>
+</div>
+<div class="mb-4">
+<p class="font-label-lg text-label-lg text-on-surface font-semibold" id="detail-role">—</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="detail-dept">—</p>
+</div>
+<!-- Contact & Meta Details Grid -->
+<div class="w-full bg-surface-container p-3 rounded-xl flex flex-col gap-2.5 text-left mb-space-lg font-body-sm text-body-sm">
+<div class="flex items-center gap-2.5 text-on-surface truncate">
+<span class="material-symbols-outlined text-[18px] text-outline">mail</span>
+<span class="truncate" id="detail-email">—</span>
+</div>
+<div class="flex items-center gap-2.5 text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-outline">call</span>
+<span id="detail-phone">—</span>
+</div>
+<div class="flex items-center gap-2.5 text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span id="detail-location">—</span>
+</div>
+<div class="flex items-center gap-2.5 text-on-surface">
+<span class="material-symbols-outlined text-[18px] text-outline">calendar_today</span>
+<span id="detail-joined">—</span>
+</div>
+</div>
+<!-- Action CTA -->
+<button class="w-full h-10 bg-primary-container text-on-primary-container hover:bg-primary font-label-md text-label-md rounded-lg font-semibold shadow-md transition-colors flex items-center justify-center gap-2">
+<span>View Profile</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<!-- Department Distribution Donut Chart Panel -->
+<div class="bg-surface-container-low p-space-lg rounded-xl shadow-md flex flex-col">
+<div class="flex items-center justify-between mb-space-md">
+<h4 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Department Distribution</h4>
+<span class="material-symbols-outlined text-outline text-[20px] cursor-pointer hover:text-on-surface transition-colors">pie_chart</span>
+</div>
+<!-- Chart Graphic and Center Metric -->
+<div class="relative flex items-center justify-center my-2">
+<!-- Donut SVG: total employees (wired live) -->
+<svg class="w-44 h-44 -rotate-90 transform" viewbox="0 0 160 160" id="hrms-emp-donut">
+<!-- Background base circle -->
+<circle cx="80" cy="80" fill="transparent" r="58" stroke="#171f33" stroke-width="16"></circle>
+<!-- Engineering: 32% (stroke-dasharray ~ 116 of 364) -->
+<circle cx="80" cy="80" fill="transparent" r="58" stroke="#4d8eff" stroke-dasharray="116 364" stroke-dashoffset="0" stroke-linecap="round" stroke-width="16"></circle>
+<!-- Operations: 22% (stroke-dasharray ~ 80 of 364) -->
+<circle cx="80" cy="80" fill="transparent" r="58" stroke="#00a572" stroke-dasharray="80 364" stroke-dashoffset="-118" stroke-linecap="round" stroke-width="16"></circle>
+<!-- Sales: 18% (stroke-dasharray ~ 65 of 364) -->
+<circle cx="80" cy="80" fill="transparent" r="58" stroke="#d0bcff" stroke-dasharray="65 364" stroke-dashoffset="-200" stroke-linecap="round" stroke-width="16"></circle>
+<!-- Finance: 10% (stroke-dasharray ~ 36 of 364) -->
+<circle cx="80" cy="80" fill="transparent" r="58" stroke="#571bc1" stroke-dasharray="36 364" stroke-dashoffset="-267" stroke-linecap="round" stroke-width="16"></circle>
+<!-- HR: 8% (stroke-dasharray ~ 29 of 364) -->
+<circle cx="80" cy="80" fill="transparent" r="58" stroke="#adc6ff" stroke-dasharray="29 364" stroke-dashoffset="-305" stroke-linecap="round" stroke-width="16"></circle>
+<!-- Marketing: 6% (stroke-dasharray ~ 22 of 364) -->
+<circle cx="80" cy="80" fill="transparent" r="58" stroke="#ffb4ab" stroke-dasharray="22 364" stroke-dashoffset="-336" stroke-linecap="round" stroke-width="16"></circle>
+</svg>
+<!-- Donut Hole Label -->
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center pointer-events-none">
+<span class="font-display-lg text-display-lg text-on-surface font-bold leading-none" id="hrms-emp-donut-total">287</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mt-1">Employees</span>
+</div>
+</div>
+<!-- Metric Legend Breakdown -->
+<div class="grid grid-cols-2 gap-x-3 gap-y-2 mt-3 pt-3 bg-surface-container p-3 rounded-lg font-label-md text-label-md" id="hrms-emp-donut-legend">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+<span class="text-on-surface-variant">Engineering</span>
+</div>
+<span class="font-semibold text-on-surface">32%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-container"></span>
+<span class="text-on-surface-variant">Operations</span>
+</div>
+<span class="font-semibold text-on-surface">22%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="text-on-surface-variant">Sales</span>
+</div>
+<span class="font-semibold text-on-surface">18%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container"></span>
+<span class="text-on-surface-variant">Finance</span>
+</div>
+<span class="font-semibold text-on-surface">10%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-fixed-dim"></span>
+<span class="text-on-surface-variant">HR</span>
+</div>
+<span class="font-semibold text-on-surface">8%</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-error"></span>
+<span class="text-on-surface-variant">Marketing</span>
+</div>
+<span class="font-semibold text-on-surface">6%</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="fixed inset-0 z-50 flex items-center justify-center p-space-md hidden" id="add-modal">
+<div class="fixed inset-0 bg-inverse-surface/40 backdrop-blur-sm" onclick="document.getElementById('add-modal').classList.add('hidden')"></div>
+<div class="relative w-full max-w-2xl bg-surface-container-lowest rounded-2xl shadow-2xl overflow-hidden z-10 flex flex-col max-h-[921px]">
+<div class="p-space-lg bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">person_add</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface">Add New Employee</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Create a new employee record</p>
+</div>
+</div>
+<button class="p-space-xs rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-colors" onclick="document.getElementById('add-modal').classList.add('hidden')" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="p-space-lg overflow-y-auto space-y-space-md">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">First Name *</label>
+<input class="w-full h-10 px-3 bg-surface-container-low rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest transition-all" placeholder="First name" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Last Name *</label>
+<input class="w-full h-10 px-3 bg-surface-container-low rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest transition-all" placeholder="e.g. Vance" type="text"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Employee Code *</label>
+<input class="w-full h-10 px-3 bg-surface-container-low rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest transition-all" placeholder="e.g. EMP-004" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Phone</label>
+<input class="w-full h-10 px-3 bg-surface-container-low rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest transition-all" placeholder="e.g. +91 98765 43210" type="tel"/>
+</div>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Work Email *</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">mail</span>
+<input class="w-full h-10 pl-10 pr-3 bg-surface-container-low rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest transition-all" placeholder="name@company.local" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Job Title / Role *</label>
+<input class="w-full h-10 px-3 bg-surface-container-low rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest transition-all" placeholder="e.g. Lead DevOps Engineer" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Department *</label>
+<select class="w-full h-10 px-3 bg-surface-container-low rounded-lg text-body-md font-body-md text-on-surface focus:outline-none cursor-pointer">
+<option value="">—</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Direct Manager</label>
+<select class="w-full h-10 px-3 bg-surface-container-low rounded-lg text-body-md font-body-md text-on-surface focus:outline-none cursor-pointer">
+<option>—</option>
+</select>
+</div>
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Employment Type *</label>
+<select class="w-full h-10 px-3 bg-surface-container-low rounded-lg text-body-md font-body-md text-on-surface focus:outline-none cursor-pointer">
+<option value="full_time">Full Time</option>
+<option value="part_time">Part Time</option>
+<option value="contract">Contract</option>
+<option value="intern">Internship</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="space-y-1">
+<label class="font-label-sm text-label-sm text-on-surface font-semibold">Start Date *</label>
+<input class="w-full h-10 px-3 bg-surface-container-low rounded-lg text-body-md font-body-md text-on-surface focus:outline-none focus:bg-surface-container-lowest transition-all cursor-pointer" type="date"/>
+</div>
+</div>
+</div>
+<div class="p-space-lg bg-surface-container-low flex items-center justify-end gap-space-sm">
+<button class="px-space-md py-2.5 rounded-lg bg-surface-container-lowest text-on-surface hover:bg-surface-container font-label-md text-label-md font-medium transition-colors" onclick="document.getElementById('add-modal').classList.add('hidden')" type="button">
+          Cancel
+        </button>
+<button class="px-space-lg py-2.5 rounded-lg bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md font-semibold transition-all shadow-sm" type="button">
+          Save Employee
+        </button>
+</div>
+</div>
+</div>
+<script>
+  function selectEmployee(name, empId, role, dept, location, joinDate, status, email, phone) {
+    document.getElementById('detail-name').innerText = name;
+    document.getElementById('detail-empid').innerText = empId;
+    document.getElementById('detail-role').innerText = role;
+    document.getElementById('detail-dept').innerText = dept;
+    document.getElementById('detail-location').innerText = location;
+    document.getElementById('detail-joined').innerText = 'Joined ' + joinDate;
+    document.getElementById('detail-email').innerText = email;
+    document.getElementById('detail-phone').innerText = phone;
+
+    const statusEl = document.getElementById('detail-status');
+    if (status === 'Active') {
+      statusEl.className = 'inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full font-label-sm text-label-sm bg-tertiary-container/30 text-tertiary font-medium';
+      statusEl.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Active';
+    } else {
+      statusEl.className = 'inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full font-label-sm text-label-sm bg-secondary-fixed/20 text-secondary font-medium';
+      statusEl.innerHTML = '<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> ' + status;
+    }
+  }
+
+  // Instant filter search feedback
+  const searchInput = document.getElementById('employee-table-search');
+  if (searchInput) {
+    searchInput.addEventListener('input', function(e) {
+      const query = e.target.value.toLowerCase();
+      const rows = document.querySelectorAll('tbody tr');
+      rows.forEach(row => {
+        const text = row.innerText.toLowerCase();
+        row.style.display = text.includes(query) ? '' : 'none';
+      });
+    });
+  }
+</script></main></div></body></html>

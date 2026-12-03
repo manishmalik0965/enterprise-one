@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link rel="stylesheet" href="/hrms-dark.css"/></head><body class="bg-surface font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest z-50 flex flex-col justify-between py-space-lg shadow-[0_1px_8px_rgba(0,0,0,0.35)]"><div class="flex flex-col"><div class="px-space-lg pb-space-lg flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center shadow-[0_0_12px_rgba(77,142,255,0.45)]"><span class="material-symbols-outlined text-on-primary-container text-[20px]">hub</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">Enterprise One</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-none mt-1">HRMS</span></div></div></div><div class="overflow-y-auto flex-1 px-space-sm"><div class="mb-space-lg"><div class="px-space-md py-space-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">Main</div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-[0_0_10px_rgba(77,142,255,0.25)]"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span>Dashboard</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="employees" href="#"><span class="material-symbols-outlined text-[20px]">badge</span>Employees</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="attendance" href="#"><span class="material-symbols-outlined text-[20px]">schedule</span>Attendance</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="leave-management" href="#"><span class="material-symbols-outlined text-[20px]">event_available</span>Leave Management</a></nav></div><div class="mb-space-lg"><div class="px-space-md py-space-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">Talent & Reward</div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-[0_0_10px_rgba(77,142,255,0.25)]"><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm transition-colors bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-[0_0_10px_rgba(77,142,255,0.25)]" data-path="recruitment" href="#"><span class="material-symbols-outlined text-[20px]">person_search</span>Recruitment</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="performance" href="#"><span class="material-symbols-outlined text-[20px]">trending_up</span>Performance</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="payroll" href="#"><span class="material-symbols-outlined text-[20px]">payments</span>Payroll</a></nav></div><div><div class="px-space-md py-space-xs font-label-sm text-label-sm text-outline uppercase tracking-wider">System & Personal</div><nav class="flex flex-col gap-1" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-[0_0_10px_rgba(77,142,255,0.25)]"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="employee-profile" href="#"><span class="material-symbols-outlined text-[20px]">account_box</span>Employee Profile</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="reports" href="#"><span class="material-symbols-outlined text-[20px]">analytics</span>Reports</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors font-label-lg text-label-lg" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span>Settings</a></nav></div></div></div><div class="px-space-sm pt-space-md"><div class="bg-surface-container-low p-space-md rounded-xl flex items-center justify-between"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface-variant">Active Workspace</span><span class="font-headline-sm text-headline-sm text-on-surface font-semibold" id="hrms-seats-badge">— Seats</span></div><span class="font-label-sm text-label-sm bg-tertiary-container text-on-tertiary-container px-space-sm py-0.5 rounded-full">Enterprise</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.3)] z-40 flex items-center justify-between px-gutter-desktop"><div class="flex-1 max-w-xl"><div class="relative flex items-center"><span class="material-symbols-outlined absolute left-3 text-outline text-[20px]">search</span><input class="w-full h-10 bg-surface-container-low text-on-surface placeholder:text-outline font-body-sm text-body-sm pl-10 pr-4 rounded-lg focus:outline-none focus:ring-1 focus:ring-primary" placeholder="Search employees, reports, policies, or actions... ⌘K" type="text"/></div></div><div class="flex items-center gap-space-md ml-space-lg"><div class="flex items-center bg-surface-container-low p-1 rounded-lg"><button aria-label="Theme indicator" class="px-space-sm py-1 rounded bg-surface-container text-on-surface flex items-center"><span class="material-symbols-outlined text-[18px]">dark_mode</span></button></div><button class="h-9 px-space-md bg-primary-container text-on-primary-container font-label-md text-label-md rounded-lg flex items-center gap-1 shadow-[0_0_12px_rgba(77,142,255,0.35)] hover:bg-primary transition-colors"><span class="material-symbols-outlined text-[18px]">add</span>Quick Action<span class="material-symbols-outlined text-[16px]">expand_more</span></button><button aria-label="Notifications" class="relative p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-error"></span></button><button aria-label="Help" class="p-2 rounded-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">help</span></button><div class="flex items-center gap-space-sm pl-space-sm"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div><div class="hidden xl:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface leading-tight" id="hrms-user-name">—</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight" id="hrms-user-role"></span></div></div></div></header><main class="relative pt-16 bg-surface min-h-screen w-full px-gutter-desktop py-space-xl"><div class="flex flex-col w-full gap-space-xl">
+<!-- Header Title & Action Toolbar -->
+<div class="flex flex-col md:flex-row md:items-center md:justify-between gap-space-md">
+<div class="flex flex-col">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Recruitment</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">Manage your hiring process from job posting to onboarding.</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="h-9 px-space-md bg-surface-container-high hover:bg-surface-variant text-on-surface font-label-md text-label-md rounded-lg flex items-center gap-1.5 shadow-sm transition-all">
+<span class="material-symbols-outlined text-[18px]">download</span>
+        Export
+      </button>
+<button class="h-9 px-space-lg bg-primary-container hover:bg-primary text-on-primary-container hover:text-on-primary font-label-md text-label-md rounded-lg flex items-center gap-1.5 shadow-[0_0_14px_rgba(77,142,255,0.3)] transition-all">
+<span class="material-symbols-outlined text-[18px]">add</span>
+        Create Job
+      </button>
+</div>
+</div>
+<!-- 5 KPI Key Metric Cards -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-space-md">
+<!-- Card 1: Open Positions -->
+<div class="bg-surface-container-low p-space-lg rounded-xl shadow-sm flex items-center gap-space-md hover:bg-surface-container transition-colors">
+<div class="w-12 h-12 rounded-xl bg-primary-container/20 text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">work</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider truncate">Open Positions</span>
+<span id="hrms-rec-kpi-open" class="font-display-lg text-display-lg text-on-surface font-bold leading-none mt-1">—</span>
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-0.5 mt-1 font-semibold">
+        </span>
+</div>
+</div>
+<!-- Card 2: Total Candidates -->
+<div class="bg-surface-container-low p-space-lg rounded-xl shadow-sm flex items-center gap-space-md hover:bg-surface-container transition-colors">
+<div class="w-12 h-12 rounded-xl bg-tertiary-container/20 text-tertiary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">group</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider truncate">Total Candidates</span>
+<span id="hrms-rec-kpi-total" class="font-display-lg text-display-lg text-on-surface font-bold leading-none mt-1">—</span>
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-0.5 mt-1 font-semibold">
+        </span>
+</div>
+</div>
+<!-- Card 3: In Interview -->
+<div class="bg-surface-container-low p-space-lg rounded-xl shadow-sm flex items-center gap-space-md hover:bg-surface-container transition-colors">
+<div class="w-12 h-12 rounded-xl bg-secondary-container/30 text-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">video_call</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider truncate">In Interview</span>
+<span id="hrms-rec-kpi-interview" class="font-display-lg text-display-lg text-on-surface font-bold leading-none mt-1">—</span>
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-0.5 mt-1 font-semibold">
+        </span>
+</div>
+</div>
+<!-- Card 4: Offers Made -->
+<div class="bg-surface-container-low p-space-lg rounded-xl shadow-sm flex items-center gap-space-md hover:bg-surface-container transition-colors">
+<div class="w-12 h-12 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">card_giftcard</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider truncate">Offers Made</span>
+<span id="hrms-rec-kpi-offers" class="font-display-lg text-display-lg text-on-surface font-bold leading-none mt-1">—</span>
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-0.5 mt-1 font-semibold">
+        </span>
+</div>
+</div>
+<!-- Card 5: Hired -->
+<div class="bg-surface-container-low p-space-lg rounded-xl shadow-sm flex items-center gap-space-md hover:bg-surface-container transition-colors">
+<div class="w-12 h-12 rounded-xl bg-tertiary/20 text-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">verified</span>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider truncate">Hired</span>
+<span id="hrms-rec-kpi-hired" class="font-display-lg text-display-lg text-on-surface font-bold leading-none mt-1">—</span>
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-0.5 mt-1 font-semibold">
+        </span>
+</div>
+</div>
+</div>
+<!-- Primary Middle Row: Funnel Pipeline, Active Jobs Table, Sources Donut -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-stretch">
+<!-- Pipeline Funnel -->
+<div class="xl:col-span-3 bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between shadow-sm">
+<div class="flex items-center justify-between pb-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Recruitment Pipeline</h2>
+<span class="material-symbols-outlined text-outline text-[18px] cursor-pointer hover:text-on-surface">more_horiz</span>
+</div>
+<div class="flex flex-col my-auto py-space-sm gap-space-md">
+<!-- SVG Inverted Funnel Geometry -->
+<div id="hrms-rec-funnel-svg" class="relative w-full flex justify-center py-space-xs">
+<svg class="w-full max-w-[200px] h-36 filter drop-shadow-md" fill="none" viewbox="0 0 200 150" xmlns="http://www.w3.org/2000/svg">
+<!-- Tier 1: Applied -->
+<polygon fill="#4d8eff" points="10,5 190,5 174,32 26,32"></polygon>
+<!-- Tier 2: Screening -->
+<polygon fill="#38bdf8" points="28,35 172,35 156,62 44,62"></polygon>
+<!-- Tier 3: Interview -->
+<polygon fill="#a855f7" points="46,65 154,65 138,92 62,92"></polygon>
+<!-- Tier 4: Offer -->
+<polygon fill="#f59e0b" points="64,95 136,95 120,122 80,122"></polygon>
+<!-- Tier 5: Hired -->
+<polygon fill="#10b981" points="82,125 118,125 106,145 94,145"></polygon>
+</svg>
+</div>
+<!-- Funnel Stages Metrics Breakdown -->
+<div class="flex flex-col gap-2 bg-surface-container-lowest/60 p-space-sm rounded-lg">
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+<span class="text-on-surface-variant font-label-md text-label-md">Applied</span>
+</div>
+<div class="flex items-center gap-space-md font-data-mono text-data-mono">
+<span id="hrms-rec-funnel-applied-count" class="text-on-surface font-semibold">—</span>
+<span id="hrms-rec-funnel-applied-pct" class="text-outline w-10 text-right">100%</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-[#38bdf8]"></span>
+<span class="text-on-surface-variant font-label-md text-label-md">Screening</span>
+</div>
+<div class="flex items-center gap-space-md font-data-mono text-data-mono">
+<span id="hrms-rec-funnel-screening-count" class="text-on-surface font-semibold">—</span>
+<span id="hrms-rec-funnel-screening-pct" class="text-outline w-10 text-right">48%</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="text-on-surface-variant font-label-md text-label-md">Interview</span>
+</div>
+<div class="flex items-center gap-space-md font-data-mono text-data-mono">
+<span id="hrms-rec-funnel-interview-count" class="text-on-surface font-semibold">—</span>
+<span id="hrms-rec-funnel-interview-pct" class="text-outline w-10 text-right">13%</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+<span class="text-on-surface-variant font-label-md text-label-md">Offer</span>
+</div>
+<div class="flex items-center gap-space-md font-data-mono text-data-mono">
+<span id="hrms-rec-funnel-offer-count" class="text-on-surface font-semibold">—</span>
+<span id="hrms-rec-funnel-offer-pct" class="text-outline w-10 text-right">7%</span>
+</div>
+</div>
+<div class="flex items-center justify-between text-body-sm font-body-sm">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary"></span>
+<span class="text-on-surface-variant font-label-md text-label-md">Hired</span>
+</div>
+<div class="flex items-center gap-space-md font-data-mono text-data-mono">
+<span id="hrms-rec-funnel-hired-count" class="text-on-surface font-semibold">—</span>
+<span id="hrms-rec-funnel-hired-pct" class="text-outline w-10 text-right">4%</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Active Job Openings Table -->
+<div class="xl:col-span-6 bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between shadow-sm overflow-hidden">
+<div>
+<div class="flex items-center justify-between pb-space-md">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Active Job Openings</h2>
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">5 Active</span>
+</div>
+<button class="font-label-md text-label-md text-primary hover:underline flex items-center gap-0.5">
+            View All
+            <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-lowest/80 text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider h-10">
+<th class="px-space-md rounded-l-lg w-8">#</th>
+<th class="px-space-md">Job Title</th>
+<th class="px-space-md">Department</th>
+<th class="px-space-md">Location</th>
+<th class="px-space-md text-center">Applicants</th>
+<th class="px-space-md text-center">Status</th>
+<th class="px-space-md text-right rounded-r-lg">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-lowest/40 font-body-sm text-body-sm">
+<tr class="hover:bg-surface-container transition-colors h-12">
+<td class="px-space-md text-outline font-data-mono">1</td>
+<td class="px-space-md font-label-lg text-label-lg text-on-surface font-medium">Software Engineer</td>
+<td class="px-space-md text-on-surface-variant">Engineering</td>
+<td class="px-space-md text-on-surface-variant">Delhi (Hybrid)</td>
+<td class="px-space-md text-center font-data-mono text-primary font-semibold">48</td>
+<td class="px-space-md text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-tertiary-container/20 text-tertiary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary mr-1.5"></span>Open
+                  </span>
+</td>
+<td class="px-space-md text-right">
+<button class="text-outline hover:text-on-surface p-1 rounded-lg hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container transition-colors h-12">
+<td class="px-space-md text-outline font-data-mono">2</td>
+<td class="px-space-md font-label-lg text-label-lg text-on-surface font-medium">UI/UX Designer</td>
+<td class="px-space-md text-on-surface-variant">Design</td>
+<td class="px-space-md text-on-surface-variant">Bangalore (Remote)</td>
+<td class="px-space-md text-center font-data-mono text-primary font-semibold">32</td>
+<td class="px-space-md text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-tertiary-container/20 text-tertiary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary mr-1.5"></span>Open
+                  </span>
+</td>
+<td class="px-space-md text-right">
+<button class="text-outline hover:text-on-surface p-1 rounded-lg hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container transition-colors h-12">
+<td class="px-space-md text-outline font-data-mono">3</td>
+<td class="px-space-md font-label-lg text-label-lg text-on-surface font-medium">Sales Executive</td>
+<td class="px-space-md text-on-surface-variant">Sales</td>
+<td class="px-space-md text-on-surface-variant">Mumbai (On-site)</td>
+<td class="px-space-md text-center font-data-mono text-primary font-semibold">28</td>
+<td class="px-space-md text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-tertiary-container/20 text-tertiary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary mr-1.5"></span>Open
+                  </span>
+</td>
+<td class="px-space-md text-right">
+<button class="text-outline hover:text-on-surface p-1 rounded-lg hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container transition-colors h-12">
+<td class="px-space-md text-outline font-data-mono">4</td>
+<td class="px-space-md font-label-lg text-label-lg text-on-surface font-medium">HR Specialist</td>
+<td class="px-space-md text-on-surface-variant">HR</td>
+<td class="px-space-md text-on-surface-variant">Delhi (On-site)</td>
+<td class="px-space-md text-center font-data-mono text-primary font-semibold">18</td>
+<td class="px-space-md text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-tertiary-container/20 text-tertiary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary mr-1.5"></span>Open
+                  </span>
+</td>
+<td class="px-space-md text-right">
+<button class="text-outline hover:text-on-surface p-1 rounded-lg hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container transition-colors h-12">
+<td class="px-space-md text-outline font-data-mono">5</td>
+<td class="px-space-md font-label-lg text-label-lg text-on-surface font-medium">Marketing Executive</td>
+<td class="px-space-md text-on-surface-variant">Marketing</td>
+<td class="px-space-md text-on-surface-variant">Pune (Hybrid)</td>
+<td class="px-space-md text-center font-data-mono text-primary font-semibold">24</td>
+<td class="px-space-md text-center">
+<span class="inline-flex items-center px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-tertiary-container/20 text-tertiary font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary mr-1.5"></span>Open
+                  </span>
+</td>
+<td class="px-space-md text-right">
+<button class="text-outline hover:text-on-surface p-1 rounded-lg hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-between text-outline font-label-sm text-label-sm">
+<span>Showing 5 of 12 job postings</span>
+<div class="flex items-center gap-1">
+<button class="p-1 rounded hover:bg-surface-container-high text-on-surface"><span class="material-symbols-outlined text-[16px]">chevron_left</span></button>
+<span class="text-on-surface px-1">1</span>
+<button class="p-1 rounded hover:bg-surface-container-high text-on-surface"><span class="material-symbols-outlined text-[16px]">chevron_right</span></button>
+</div>
+</div>
+</div>
+<!-- Candidate Sources Donut Section -->
+<div class="xl:col-span-3 bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between shadow-sm">
+<div class="flex items-center justify-between pb-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Candidate Sources</h2>
+<span class="material-symbols-outlined text-outline text-[18px]">pie_chart</span>
+</div>
+<!-- Donut Vector Chart -->
+<div class="relative w-full flex items-center justify-center py-space-sm">
+<svg id="hrms-rec-sources-donut" class="w-44 h-44 -rotate-90 transform" viewbox="0 0 120 120">
+<circle cx="60" cy="60" fill="none" r="48" stroke="#222a3d" stroke-width="14"></circle>
+<circle cx="60" cy="60" fill="none" r="48" stroke="#4d8eff" stroke-dasharray="114.6 301.6" stroke-dashoffset="0" stroke-linecap="round" stroke-width="14"></circle>
+<circle cx="60" cy="60" fill="none" r="48" stroke="#38bdf8" stroke-dasharray="66.3 301.6" stroke-dashoffset="-118" stroke-linecap="round" stroke-width="14"></circle>
+<circle cx="60" cy="60" fill="none" r="48" stroke="#a855f7" stroke-dasharray="45.2 301.6" stroke-dashoffset="-188" stroke-linecap="round" stroke-width="14"></circle>
+<circle cx="60" cy="60" fill="none" r="48" stroke="#f59e0b" stroke-dasharray="30.1 301.6" stroke-dashoffset="-236" stroke-linecap="round" stroke-width="14"></circle>
+<circle cx="60" cy="60" fill="none" r="48" stroke="#10b981" stroke-dasharray="24.1 301.6" stroke-dashoffset="-268" stroke-linecap="round" stroke-width="14"></circle>
+<circle cx="60" cy="60" fill="none" r="48" stroke="#ec4899" stroke-dasharray="18 301.6" stroke-dashoffset="-293" stroke-linecap="round" stroke-width="14"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+<span id="hrms-rec-sources-total" class="font-headline-lg text-headline-lg text-on-surface font-bold">—</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Candidates</span>
+</div>
+</div>
+<!-- Sources Legend -->
+<div id="hrms-rec-sources-legend" class="grid grid-cols-2 gap-x-2 gap-y-1.5 pt-space-xs font-label-sm text-label-sm">
+<div class="flex items-center justify-between bg-surface-container-lowest/50 px-2 py-1 rounded">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-[#4d8eff]"></span>
+<span class="text-on-surface-variant truncate">LinkedIn</span>
+</div>
+<span class="font-data-mono font-semibold text-on-surface">38%</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-lowest/50 px-2 py-1 rounded">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-[#38bdf8]"></span>
+<span class="text-on-surface-variant truncate">Website</span>
+</div>
+<span class="font-data-mono font-semibold text-on-surface">22%</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-lowest/50 px-2 py-1 rounded">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-[#a855f7]"></span>
+<span class="text-on-surface-variant truncate">Indeed</span>
+</div>
+<span class="font-data-mono font-semibold text-on-surface">15%</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-lowest/50 px-2 py-1 rounded">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-[#f59e0b]"></span>
+<span class="text-on-surface-variant truncate">Naukri</span>
+</div>
+<span class="font-data-mono font-semibold text-on-surface">10%</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-lowest/50 px-2 py-1 rounded">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-[#10b981]"></span>
+<span class="text-on-surface-variant truncate">Referral</span>
+</div>
+<span class="font-data-mono font-semibold text-on-surface">8%</span>
+</div>
+<div class="flex items-center justify-between bg-surface-container-lowest/50 px-2 py-1 rounded">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-[#ec4899]"></span>
+<span class="text-on-surface-variant truncate">Others</span>
+</div>
+<span class="font-data-mono font-semibold text-on-surface">7%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Lower Row: Recent Applications, Recruitment Multi-bar Analytics, Upcoming Interviews -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-stretch">
+<!-- Recent Applications Card -->
+<div class="xl:col-span-4 bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between shadow-sm">
+<div>
+<div class="flex items-center justify-between pb-space-md">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Recent Applications</h2>
+<button class="font-label-md text-label-md text-primary hover:underline">View All</button>
+</div>
+<div class="flex flex-col divide-y divide-surface-container-lowest/50">
+<p class="py-2.5 font-body-sm text-body-sm text-outline">— No candidates yet.</p>
+</div>
+</div>
+<div class="pt-space-sm text-center">
+<button class="w-full py-2 bg-surface-container hover:bg-surface-container-high rounded-lg text-on-surface font-label-md text-label-md transition-colors">Review All 248 Inquiries</button>
+</div>
+</div>
+<!-- Recruitment Analytics Multi-Bar Chart -->
+<div class="xl:col-span-5 bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between shadow-sm">
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-space-sm pb-space-sm">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Recruitment Analytics</h2>
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-3 text-label-sm font-label-sm">
+<span class="flex items-center gap-1 text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-[#4d8eff]"></span>Apps</span>
+<span class="flex items-center gap-1 text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-[#a855f7]"></span>Interviews</span>
+<span class="flex items-center gap-1 text-on-surface-variant"><span class="w-2 h-2 rounded-full bg-[#10b981]"></span>Hired</span>
+</div>
+<div class="px-2.5 py-1 bg-surface-container rounded-lg text-on-surface font-label-sm text-label-sm flex items-center gap-1">
+            Last 6 Months
+            <span class="material-symbols-outlined text-[14px]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Analytical Histogram Visual -->
+<div class="w-full flex-1 flex flex-col justify-end pt-space-md pb-space-xs">
+<div id="hrms-rec-analytics" class="h-44 w-full flex items-end justify-between gap-2 px-2 border-b border-surface-container-highest">
+<!-- Month: Jan -->
+<div class="flex-1 flex flex-col items-center gap-1 h-full justify-end">
+<div class="flex items-end gap-1 w-full justify-center h-full">
+<div class="w-2 sm:w-2.5 bg-[#4d8eff] rounded-t-sm" style="height: 58%;"></div>
+<div class="w-2 sm:w-2.5 bg-[#a855f7] rounded-t-sm" style="height: 24%;"></div>
+<div class="w-2 sm:w-2.5 bg-[#10b981] rounded-t-sm" style="height: 10%;"></div>
+</div>
+<span class="font-data-mono text-data-mono text-outline text-[11px]">Jan</span>
+</div>
+<!-- Month: Feb -->
+<div class="flex-1 flex flex-col items-center gap-1 h-full justify-end">
+<div class="flex items-end gap-1 w-full justify-center h-full">
+<div class="w-2 sm:w-2.5 bg-[#4d8eff] rounded-t-sm" style="height: 72%;"></div>
+<div class="w-2 sm:w-2.5 bg-[#a855f7] rounded-t-sm" style="height: 38%;"></div>
+<div class="w-2 sm:w-2.5 bg-[#10b981] rounded-t-sm" style="height: 14%;"></div>
+</div>
+<span class="font-data-mono text-data-mono text-outline text-[11px]">Feb</span>
+</div>
+<!-- Month: Mar -->
+<div class="flex-1 flex flex-col items-center gap-1 h-full justify-end">
+<div class="flex items-end gap-1 w-full justify-center h-full">
+<div class="w-2 sm:w-2.5 bg-[#4d8eff] rounded-t-sm" style="height: 64%;"></div>
+<div class="w-2 sm:w-2.5 bg-[#a855f7] rounded-t-sm" style="height: 30%;"></div>
+<div class="w-2 sm:w-2.5 bg-[#10b981] rounded-t-sm" style="height: 12%;"></div>
+</div>
+<span class="font-data-mono text-data-mono text-outline text-[11px]">Mar</span>
+</div>
+<!-- Month: Apr -->
+<div class="flex-1 flex flex-col items-center gap-1 h-full justify-end">
+<div class="flex items-end gap-1 w-full justify-center h-full">
+<div class="w-2 sm:w-2.5 bg-[#4d8eff] rounded-t-sm" style="height: 80%;"></div>
+<div class="w-2 sm:w-2.5 bg-[#a855f7] rounded-t-sm" style="height: 44%;"></div>
+<div class="w-2 sm:w-2.5 bg-[#10b981] rounded-t-sm" style="height: 20%;"></div>
+</div>
+<span class="font-data-mono text-data-mono text-outline text-[11px]">Apr</span>
+</div>
+<!-- Month: May -->
+<div class="flex-1 flex flex-col items-center gap-1 h-full justify-end">
+<div class="flex items-end gap-1 w-full justify-center h-full">
+<div class="w-2 sm:w-2.5 bg-[#4d8eff] rounded-t-sm" style="height: 86%;"></div>
+<div class="w-2 sm:w-2.5 bg-[#a855f7] rounded-t-sm" style="height: 52%;"></div>
+<div class="w-2 sm:w-2.5 bg-[#10b981] rounded-t-sm" style="height: 22%;"></div>
+</div>
+<span class="font-data-mono text-data-mono text-outline text-[11px]">May</span>
+</div>
+<!-- Month: Jun -->
+<div class="flex-1 flex flex-col items-center gap-1 h-full justify-end">
+<div class="flex items-end gap-1 w-full justify-center h-full">
+<div class="w-2 sm:w-2.5 bg-[#4d8eff] rounded-t-sm" style="height: 94%;"></div>
+<div class="w-2 sm:w-2.5 bg-[#a855f7] rounded-t-sm" style="height: 58%;"></div>
+<div class="w-2 sm:w-2.5 bg-[#10b981] rounded-t-sm" style="height: 28%;"></div>
+</div>
+<span class="font-data-mono text-data-mono text-outline text-[11px]">Jun</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between text-outline font-label-sm text-label-sm pt-space-xs">
+<span class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[15px]">insights</span>
+          Conversion velocity +18.4%
+        </span>
+<span>Average cycle: 21 days</span>
+</div>
+</div>
+<!-- Upcoming Interviews Schedule Card -->
+<div class="xl:col-span-3 bg-surface-container-low p-space-lg rounded-xl flex flex-col justify-between shadow-sm">
+<div>
+<div class="flex items-center justify-between pb-space-md">
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Upcoming Interviews</h2>
+</div>
+<p class="font-body-sm text-body-sm text-outline">— No interviews scheduled.</p>
+</div>
+<div class="pt-space-sm">
+<button class="w-full py-2 bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md rounded-lg flex items-center justify-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+          Open Interview Calendar
+        </button>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

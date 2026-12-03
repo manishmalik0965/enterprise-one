@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link rel="stylesheet" href="/hrms-light.css"/></head><body class="bg-background font-body-md text-on-surface antialiased"><div class="fixed inset-0 z-40 bg-inverse-surface/40 backdrop-blur-sm hidden md:hidden" id="mobile-backdrop" onclick="document.getElementById('sidebar').classList.add('-translate-x-full');this.classList.add('hidden');"></div><aside class="fixed left-0 top-0 bottom-0 h-screen w-72 bg-surface-container-lowest z-50 flex flex-col justify-between transition-transform duration-300 ease-in-out -translate-x-full md:translate-x-0 shadow-[0_1px_8px_rgba(0,0,0,0.04)]" id="sidebar"><div class="flex flex-col h-full"><div class="h-16 px-space-lg flex items-center justify-between bg-surface-container-lowest"><div class="flex items-center gap-space-sm"><img alt="Enterprise One Logo" class="h-8 w-auto object-contain" src="/logos/hrms.svg"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface leading-none">Enterprise One</span><span class="font-label-sm text-[10px] text-primary tracking-wide uppercase mt-space-xs">HRMS</span></div></div><button class="md:hidden text-on-surface-variant hover:text-on-surface p-space-xs" onclick="document.getElementById('sidebar').classList.add('-translate-x-full');document.getElementById('mobile-backdrop').classList.add('hidden');" type="button"><span class="material-symbols-outlined text-[20px]">close</span></button></div><div class="flex-1 overflow-y-auto px-space-md py-space-sm space-y-space-md"><div class="space-y-space-xs"><div class="px-space-sm font-label-sm text-label-sm tracking-wider uppercase text-on-surface-variant/70">Main</div><nav class="space-y-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-sm"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>Dashboard</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="employees" href="#"><span class="material-symbols-outlined text-[20px]">group</span><span>Employees</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="attendance" href="#"><span class="material-symbols-outlined text-[20px]">event_available</span><span>Attendance</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="leave-management" href="#"><span class="material-symbols-outlined text-[20px]">event_busy</span><span>Leave Management</span></a></nav></div><div class="space-y-space-xs"><div class="px-space-sm font-label-sm text-label-sm tracking-wider uppercase text-on-surface-variant/70">Talent &amp; Reward</div><nav class="space-y-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-sm"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="recruitment" href="#"><span class="material-symbols-outlined text-[20px]">person_add</span><span>Recruitment</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="performance" href="#"><span class="material-symbols-outlined text-[20px]">trending_up</span><span>Performance</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="payroll" href="#"><span class="material-symbols-outlined text-[20px]">credit_card</span><span>Payroll</span></a></nav></div><div class="space-y-space-xs"><div class="px-space-sm font-label-sm text-label-sm tracking-wider uppercase text-on-surface-variant/70">System &amp; Personal</div><nav class="space-y-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold rounded-lg shadow-sm"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="employee-profile" href="#"><span class="material-symbols-outlined text-[20px]">person</span><span>Employee Profile</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="reports" href="#"><span class="material-symbols-outlined text-[20px]">description</span><span>Reports</span></a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span><span>Settings</span></a></nav></div></div><div class="p-space-md bg-surface-container-low m-space-sm rounded-xl"><div class="flex items-center justify-between mb-space-xs"><div class="flex items-center gap-space-xs"><span class="w-2 h-2 rounded-full bg-primary"></span><span class="font-label-sm text-label-sm text-on-surface font-semibold">Enterprise Tier</span></div><span class="font-label-sm text-[11px] text-on-surface-variant" id="hrms-seats-badge">— Seats</span></div><div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden mb-space-sm"><div class="bg-primary h-full rounded-full" style="width: 78%;"></div></div><div class="flex items-center justify-between text-on-surface-variant font-label-sm text-[11px]"><span>Global Multi-Entity</span><button class="text-primary hover:text-on-primary-fixed-variant transition-colors" type="button"><span class="material-symbols-outlined text-[16px]">info</span></button></div></div></div></aside><div class="md:pl-72"><header class="fixed top-0 left-0 md:left-72 right-0 h-16 bg-surface-container-lowest/90 backdrop-blur-xl z-40 shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 w-full px-space-md md:px-space-lg flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-sm flex-1 max-w-2xl"><button class="md:hidden p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface" onclick="document.getElementById('sidebar').classList.remove('-translate-x-full');document.getElementById('mobile-backdrop').classList.remove('hidden');" type="button"><span class="material-symbols-outlined text-[22px]">menu</span></button><div class="relative w-full"><span class="material-symbols-outlined absolute left-space-md top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span><input class="w-full h-10 pl-10 pr-14 bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/70 font-body-md text-body-md rounded-lg outline-none focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all" placeholder="Search employees, reports, policies, or actions..." type="text"/><div class="absolute right-space-sm top-1/2 -translate-y-1/2 flex items-center gap-0.5 bg-surface-container px-space-xs py-0.5 rounded font-label-sm text-[11px] text-on-surface-variant"><span class="text-[10px]">⌘</span><span>K</span></div></div></div><div class="flex items-center gap-space-xs md:gap-space-sm"><button class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" onclick="document.documentElement.classList.toggle('dark');" title="Toggle theme" type="button"><span class="material-symbols-outlined text-[20px] dark:hidden">dark_mode</span><span class="material-symbols-outlined text-[20px] hidden dark:block">light_mode</span></button><div class="relative"><button class="hidden sm:flex items-center gap-space-xs px-space-md py-space-sm bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary-container transition-all" type="button"><span class="material-symbols-outlined text-[18px]">add</span><span>Quick Action</span><span class="material-symbols-outlined text-[16px]">expand_more</span></button></div><div class="relative"><button class="relative p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-error opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-error"></span></span></button></div><button class="p-space-xs rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">help</span></button><div class="h-6 w-px bg-outline-variant/30 hidden sm:block mx-space-xs"></div><div class="flex items-center gap-space-sm cursor-pointer pl-space-xs"><div class="relative"><div id="hrms-avatar" class="w-8 h-8 rounded-full ring-2 ring-surface-container-high bg-surface-container-high flex items-center justify-center font-label-md text-label-md text-on-surface font-semibold">—</div><span class="absolute bottom-0 right-0 w-2.5 h-2.5 bg-primary-container ring-2 ring-surface-container-lowest rounded-full"></span></div><div class="hidden lg:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight" id="hrms-user-name">—</span><span class="font-label-sm text-[11px] text-on-surface-variant leading-none" id="hrms-user-role"></span></div><span class="material-symbols-outlined text-outline text-[18px] hidden lg:block">expand_more</span></div></div></div></header><main class="w-full pt-16 min-h-screen bg-background"><div class="flex flex-col w-full">
+<div class="p-space-md md:p-space-lg space-y-space-md max-w-[1600px] mx-auto w-full">
+<!-- Top Action & Navigation Bar -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<a class="inline-flex items-center gap-space-xs text-on-surface-variant hover:text-primary transition-colors font-label-md text-label-md group" href="#">
+<span class="material-symbols-outlined text-[18px] group-hover:-translate-x-0.5 transition-transform">arrow_back</span>
+<span>Back to Employees</span>
+</a>
+<div class="flex items-center gap-space-sm ml-auto">
+<button class="inline-flex items-center gap-space-xs px-space-md py-2 bg-primary hover:bg-primary-container text-on-primary rounded-lg font-label-md text-label-md transition-all shadow-sm active:scale-[0.98]" type="button">
+<span class="material-symbols-outlined text-[18px]">edit</span>
+<span>Edit Profile</span>
+</button>
+<div class="relative inline-block text-left" id="more-actions-dropdown">
+<button class="inline-flex items-center gap-space-xs px-space-md py-2 bg-surface-container-lowest hover:bg-surface-container-low text-on-surface rounded-lg font-label-md text-label-md shadow-sm transition-colors" onclick="document.getElementById('dropdown-menu').classList.toggle('hidden')" type="button">
+<span>More Actions</span>
+<span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+<div class="hidden absolute right-0 mt-2 w-52 bg-surface-container-lowest rounded-xl shadow-lg py-1.5 z-30" id="dropdown-menu">
+<a class="flex items-center gap-space-xs px-space-md py-2 text-on-surface hover:bg-surface-container-low font-body-md text-body-md transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">download</span> Export Dossier (PDF)
+            </a>
+<a class="flex items-center gap-space-xs px-space-md py-2 text-on-surface hover:bg-surface-container-low font-body-md text-body-md transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">history</span> View Audit Logs
+            </a>
+<a class="flex items-center gap-space-xs px-space-md py-2 text-on-surface hover:bg-surface-container-low font-body-md text-body-md transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant">badge</span> Generate Digital ID
+            </a>
+<div class="my-1 h-px bg-surface-container"></div>
+<a class="flex items-center gap-space-xs px-space-md py-2 text-error hover:bg-error-container/20 font-body-md text-body-md transition-colors" href="#">
+<span class="material-symbols-outlined text-[18px]">person_off</span> Offboard Employee
+            </a>
+</div>
+</div>
+</div>
+</div>
+<!-- Main Employee Hero Card -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm p-space-md md:p-space-lg">
+<div class="flex flex-col xl:flex-row items-start xl:items-center justify-between gap-space-lg">
+<!-- Left & Center Details -->
+<div class="flex flex-col lg:flex-row items-start gap-space-lg w-full xl:w-auto">
+<!-- Avatar + Status -->
+<div class="flex flex-col items-center shrink-0">
+<div class="relative w-28 h-28 md:w-32 md:h-32 rounded-2xl overflow-hidden bg-surface-container">
+<div id="hrms-profile-avatar" class="w-full h-full flex items-center justify-center bg-surface-container text-on-surface font-headline-lg text-headline-lg font-semibold">—</div>
+</div>
+<div class="mt-space-sm inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 text-emerald-700">
+<span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+<span class="font-label-sm text-label-sm font-semibold tracking-wide">Active</span>
+</div>
+</div>
+<!-- Metadata Info -->
+<div class="space-y-space-md flex-1">
+<div>
+<div class="flex items-center gap-2">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Priya Sharma</h1>
+<span class="material-symbols-outlined text-primary text-[22px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div class="flex flex-wrap items-center gap-x-3 gap-y-1 mt-0.5">
+<span id="hrms-prof-hero-title" class="font-headline-sm text-headline-sm text-on-surface-variant font-medium">Senior Software Engineer</span>
+<span id="hrms-prof-hero-code" class="px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-data-mono-md text-data-mono-md">EMP001</span>
+</div>
+</div>
+<!-- Contact & Joining Meta -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-x-space-lg gap-y-2 text-on-surface-variant font-body-md text-body-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">mail</span>
+<span class="truncate">priya.sharma@company.com</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">call</span>
+<span>+91 98765 43210</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">location_on</span>
+<span>Bangalore, India</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-outline">calendar_today</span>
+<span>Joined 15 Jan 2023 <span class="text-on-surface-variant/70 text-body-sm">(2y 3m)</span></span>
+</div>
+</div>
+<!-- Department / Role / Manager pills -->
+<div class="flex flex-wrap items-center gap-3 pt-1">
+<div class="flex items-center gap-2 bg-surface-container-low px-3 py-2 rounded-xl">
+<div class="w-8 h-8 rounded-lg bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">domain</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] uppercase text-on-surface-variant tracking-wider">Department</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Engineering</span>
+</div>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-low px-3 py-2 rounded-xl">
+<div class="w-8 h-8 rounded-lg bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] uppercase text-on-surface-variant tracking-wider">Job Role</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Senior Software Engineer</span>
+</div>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-low px-3 py-2 rounded-xl">
+<img class="w-8 h-8 rounded-lg object-cover" data-alt="Manager photo" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] uppercase text-on-surface-variant tracking-wider">Reporting Manager</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold">Amit Kumar</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right: KPI Mini-Cards -->
+<div class="grid grid-cols-2 sm:grid-cols-4 xl:grid-cols-2 gap-space-sm w-full xl:w-80 shrink-0">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between hover:bg-surface-container transition-colors">
+<div class="flex items-center justify-between text-on-surface-variant mb-2">
+<span class="font-label-sm text-[11px] uppercase tracking-wider">Total Experience</span>
+<span class="material-symbols-outlined text-primary text-[20px]">work_history</span>
+</div>
+<div id="hrms-prof-exp" class="font-headline-md text-headline-md text-on-surface font-bold">5 Years</div>
+<div id="hrms-prof-exp-sub" class="font-label-sm text-[11px] text-emerald-600 mt-1 flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]">verified</span> Relevant tech stack
+            </div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between hover:bg-surface-container transition-colors">
+<div class="flex items-center justify-between text-on-surface-variant mb-2">
+<span class="font-label-sm text-[11px] uppercase tracking-wider">Leave Balance</span>
+<span class="material-symbols-outlined text-emerald-600 text-[20px]">beach_access</span>
+</div>
+<div id="hrms-prof-leave" class="font-headline-md text-headline-md text-on-surface font-bold">12 Days</div>
+<div id="hrms-prof-leave-sub" class="font-label-sm text-[11px] text-on-surface-variant mt-1">4 pending approvals</div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between hover:bg-surface-container transition-colors">
+<div class="flex items-center justify-between text-on-surface-variant mb-2">
+<span class="font-label-sm text-[11px] uppercase tracking-wider">Performance</span>
+<span class="material-symbols-outlined text-amber-500 text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div class="font-headline-md text-headline-md text-on-surface font-bold" id="hrms-profile-rating">— <span class="text-on-surface-variant font-normal text-body-md">/ 5</span></div>
+<div class="font-label-sm text-[11px] text-emerald-600 mt-1 flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[13px]">trending_up</span> —
+            </div>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between hover:bg-surface-container transition-colors">
+<div class="flex items-center justify-between text-on-surface-variant mb-2">
+<span class="font-label-sm text-[11px] uppercase tracking-wider">Attendance</span>
+<span class="material-symbols-outlined text-tertiary text-[20px]">schedule</span>
+</div>
+<div id="hrms-prof-att" class="font-headline-md text-headline-md text-on-surface font-bold">96%</div>
+<div id="hrms-prof-att-sub" class="font-label-sm text-[11px] text-on-surface-variant mt-1">YTD on-time log</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Navigation Tabs -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm p-1.5 overflow-x-auto scrollbar-none">
+<nav class="flex items-center gap-1 min-w-max">
+<button class="px-4 py-2 rounded-lg font-label-md text-label-md font-semibold bg-primary-container text-on-primary-container shadow-sm transition-all" type="button">Overview</button>
+<button class="px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" type="button">Personal Details</button>
+<button class="px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" type="button">Job &amp; Compensation</button>
+<button class="px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" type="button">Attendance</button>
+<button class="px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" type="button">Leave</button>
+<button class="px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" type="button">Performance</button>
+<button class="px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" type="button">Documents</button>
+<button class="px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" type="button">Training</button>
+<button class="px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" type="button">Assets</button>
+<button class="px-4 py-2 rounded-lg font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-all" type="button">Timeline</button>
+</nav>
+</div>
+<!-- 3-Column Detailed Information Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-md">
+<!-- Column 1: About Me & Skills (3.5 cols) -->
+<div class="lg:col-span-4 space-y-space-md flex flex-col">
+<!-- About Me Card -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm p-space-md md:p-space-lg flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">account_box</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">About Me</h2>
+</div>
+<button class="font-label-sm text-label-sm text-primary hover:text-on-primary-fixed-variant transition-colors flex items-center gap-0.5" type="button">
+<span class="material-symbols-outlined text-[15px]">edit</span>
+<span>Edit</span>
+</button>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              — No bio on file.
+            </p>
+</div>
+<!-- Quick Stats Highlights -->
+<div class="mt-space-lg pt-space-md bg-surface-container-low p-space-md rounded-xl">
+<span class="font-body-sm text-body-sm text-outline">— No profile completeness data.</span>
+</div>
+</div>
+<!-- Skills Card -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm p-space-md md:p-space-lg flex-1">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">psychology</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Skills</h2>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-outline">— No skills recorded.</p>
+</div>
+</div>
+<!-- Column 2: Work & Contact & Emergency (4.5 cols) -->
+<div class="lg:col-span-5 space-y-space-md">
+<!-- Work Information Card -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm p-space-md md:p-space-lg">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">business_center</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Work Information</h2>
+</div>
+<button class="font-label-sm text-label-sm text-primary hover:text-on-primary-fixed-variant transition-colors flex items-center gap-0.5" type="button">
+<span class="material-symbols-outlined text-[15px]">edit</span>
+<span>Edit</span>
+</button>
+</div>
+<div class="space-y-3 font-body-md text-body-md">
+<div class="flex items-center justify-between py-1 bg-surface-container-low/50 px-2.5 rounded-lg">
+<span class="text-on-surface-variant">Employee ID</span>
+<span class="font-data-mono-md text-data-mono-md font-semibold text-on-surface">EMP001</span>
+</div>
+<div class="flex items-center justify-between py-1 px-2.5">
+<span class="text-on-surface-variant">Department</span>
+<span class="font-medium text-on-surface">Engineering</span>
+</div>
+<div class="flex items-center justify-between py-1 bg-surface-container-low/50 px-2.5 rounded-lg">
+<span class="text-on-surface-variant">Job Role</span>
+<span class="font-medium text-on-surface">Senior Software Engineer</span>
+</div>
+<div class="flex items-center justify-between py-1 px-2.5">
+<span class="text-on-surface-variant">Employment Type</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full bg-surface-container font-label-sm text-label-sm text-on-surface">Full Time</span>
+</div>
+<div class="flex items-center justify-between py-1 bg-surface-container-low/50 px-2.5 rounded-lg">
+<span class="text-on-surface-variant">Work Location</span>
+<span class="font-medium text-on-surface">Bangalore (Hybrid)</span>
+</div>
+<div class="flex items-center justify-between py-1 px-2.5">
+<span class="text-on-surface-variant">Date of Joining</span>
+<span class="font-medium text-on-surface">15 Jan 2023</span>
+</div>
+<div class="flex items-center justify-between py-1 bg-surface-container-low/50 px-2.5 rounded-lg">
+<span class="text-on-surface-variant">Probation Period</span>
+<span class="inline-flex items-center gap-1 text-emerald-700 font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> Completed
+              </span>
+</div>
+<div class="flex items-center justify-between py-1 px-2.5">
+<span class="text-on-surface-variant">Notice Period</span>
+<span class="font-medium text-on-surface">60 Days</span>
+</div>
+</div>
+</div>
+<!-- Contact Information Card -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm p-space-md md:p-space-lg">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">contacts</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Contact Information</h2>
+</div>
+<button class="font-label-sm text-label-sm text-primary hover:text-on-primary-fixed-variant transition-colors flex items-center gap-0.5" type="button">
+<span class="material-symbols-outlined text-[15px]">edit</span>
+<span>Edit</span>
+</button>
+</div>
+<div class="space-y-3 font-body-md text-body-md">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between py-1 bg-surface-container-low/50 px-2.5 rounded-lg gap-1">
+<span class="text-on-surface-variant">Personal Email</span>
+<span class="font-medium text-on-surface">priya.sharma@gmail.com</span>
+</div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between py-1 px-2.5 gap-1">
+<span class="text-on-surface-variant">Work Email</span>
+<span class="font-medium text-primary">priya.sharma@company.com</span>
+</div>
+<div class="flex items-center justify-between py-1 bg-surface-container-low/50 px-2.5 rounded-lg">
+<span class="text-on-surface-variant">Phone</span>
+<span class="font-medium text-on-surface">+91 98765 43210</span>
+</div>
+<div class="flex items-center justify-between py-1 px-2.5">
+<span class="text-on-surface-variant">Alternate Phone</span>
+<span class="font-medium text-on-surface">+91 91234 56789</span>
+</div>
+<div class="flex flex-col py-1 bg-surface-container-low/50 px-2.5 rounded-lg">
+<span class="text-on-surface-variant text-body-sm mb-1">Address</span>
+<span class="font-medium text-on-surface leading-snug">123, Whitefield Main Road, Bangalore, Karnataka - 560066, India</span>
+</div>
+</div>
+</div>
+<!-- Emergency Contact Card -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm p-space-md md:p-space-lg">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-error text-[20px]">emergency</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Emergency Contact</h2>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-outline">— No emergency contact on file.</p>
+</div>
+</div>
+<!-- Column 3: Reporting Structure (4 cols) -->
+<div class="lg:col-span-3 space-y-space-md">
+<!-- Reporting Structure Tree Card -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm p-space-md md:p-space-lg">
+<div class="flex items-center justify-between mb-space-lg">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">account_tree</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Reporting Structure</h2>
+</div>
+</div>
+<!-- Tree View -->
+<div class="relative flex flex-col items-center">
+<!-- Manager Node -->
+<div class="w-full bg-surface-container-low hover:bg-surface-container transition-all p-3 rounded-xl flex items-center gap-3">
+<img class="w-10 h-10 rounded-full object-cover shrink-0 ring-2 ring-surface-container-lowest" data-alt="Manager photo" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+<div class="min-w-0 flex-1">
+<div id="hrms-prof-mgr-name" class="font-label-md text-label-md font-semibold text-on-surface truncate">Loading…</div>
+<div id="hrms-prof-mgr-title" class="font-body-sm text-[11px] text-on-surface-variant truncate">—</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[16px]">chevron_right</span>
+</div>
+<!-- Stem 1 -->
+<div class="w-0.5 h-6 bg-surface-container-highest my-0.5"></div>
+<!-- Current Employee (Target) Node -->
+<div class="w-full bg-primary-fixed/50 p-3 rounded-xl flex items-center gap-3 relative shadow-xs">
+<div class="relative">
+<img class="w-10 h-10 rounded-full object-cover shrink-0 ring-2 ring-primary" data-alt="Employee photo" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+<span class="absolute -top-1 -right-1 w-3.5 h-3.5 bg-primary rounded-full flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[10px]">check</span>
+</span>
+</div>
+<div class="min-w-0 flex-1">
+<div class="flex items-center gap-1.5">
+<span id="hrms-prof-cur-name" class="font-label-md text-label-md font-bold text-on-primary-fixed truncate">Loading…</span>
+<span id="hrms-prof-you-badge" class="px-1.5 py-0.2 bg-primary text-on-primary font-label-sm text-[9px] rounded uppercase font-semibold">You</span>
+</div>
+<div id="hrms-prof-cur-title" class="font-body-sm text-[11px] text-on-primary-fixed-variant truncate">—</div>
+</div>
+</div>
+<!-- Stem 2 -->
+<div class="w-0.5 h-6 bg-surface-container-highest my-0.5"></div>
+<!-- Team Members Header -->
+<div class="w-full flex items-center justify-between mb-2 px-1">
+<span id="hrms-prof-squad-count" class="font-label-sm text-[11px] uppercase tracking-wider text-on-surface-variant font-semibold">Direct Reports</span>
+
+</div>
+<!-- Subordinates Container -->
+<div id="hrms-prof-squad" class="w-full space-y-2">
+  <div class="w-full bg-surface-container-low p-2.5 rounded-xl flex items-center gap-3">
+    <div class="w-8 h-8 rounded-full overflow-hidden shrink-0 bg-surface-container-high flex items-center justify-center">
+      <img class="w-8 h-8 rounded-full object-cover shrink-0" data-alt="Employee photo" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" />
+    </div>
+    <div class="min-w-0 flex-1 flex flex-col">
+      <span class="font-label-md text-label-md font-medium text-on-surface truncate">Loading…</span>
+      <span class="font-body-sm text-[11px] text-on-surface-variant truncate">—</span>
+    </div>
+  </div>
+</div>
+</div>
+<!-- Quick Org Chart Link -->
+</div>
+<!-- Upcoming Milestone Widget -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm p-space-md">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-amber-600 text-[18px]">celebration</span>
+<span class="font-label-md text-label-md font-semibold text-on-surface">Upcoming Milestone</span>
+</div>
+<div class="bg-surface-container-low p-3 rounded-xl flex items-center justify-between">
+<div class="space-y-0.5">
+<div id="hrms-prof-milestone-title" class="font-label-md text-label-md text-on-surface font-medium">—</div>
+<div id="hrms-prof-milestone-date" class="font-body-sm text-[11px] text-on-surface-variant">—</div>
+</div>
+<span class="material-symbols-outlined text-amber-500 text-[24px]">military_tech</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>
